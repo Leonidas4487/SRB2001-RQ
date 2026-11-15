@@ -1,7 +1,7 @@
 Maincfg Category
 GameData = srb2001-rq.dat
 UseBlackRock = true 
-CustomVersion = ^4SRB2001^0 ^5Re^0-^2Quested^0 ^Fv0.26
+CustomVersion = ^4SRB2001^0 ^5Re^0-^2Quested^0 ^Fv0
 LoopTitle = false
 UseContinues = true
 NumDemos = 0
@@ -626,6 +626,55 @@ NextLevel = 40
 TypeOfLevel = Hangout
 SkyNum = 4
 SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 40
+Levelname = Forgotten Hardware
+SubTitle = Re-wired Cables
+Act = 0
+Keywords = FHZH
+Music = FHZ1
+NextLevel = 41
+TypeOfLevel = Hangout
+SkyNum = 6
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 41
+Levelname = Drenched Caverns
+SubTitle = Water-fallers over here!
+Act = 0
+Keywords = DCZH
+Music = DCZ1
+TypeOfLevel = Hangout
+NextLevel = 42
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 42
+Levelname = Tubular Tunnels
+SubTitle = Hanging out in post-hell
+Act = 0
+Keywords = TTZH
+Music = TTZ1
+TypeOfLevel = Hangout
+NextLevel = 43
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 43
+Levelname = Cloudy Cliff-Face
+SubTitle = insert texty
+Act = 0
+Keywords = CCFZZH
+Music = CCFZ1
+TypeOfLevel = Hangout
+NextLevel = 44
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
 
 #--SPECIAL STAGEES--
 Level B1
