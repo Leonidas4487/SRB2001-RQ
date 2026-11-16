@@ -35,7 +35,7 @@ I will NOT list some of the exclusive stuff or unlockable/secret levels from thi
 ## Credits and Assets (SPOILERS FOR THE MAP PACK)
 Things that I used/borrowed for this project:
 - [ClovesCloestarSRB2 for "New Springs!"](https://mb.srb2.org/addons/new-springs.8942/) (using it for adding more variants of the classic 3 colored springs)
-- [Sir Thoksalot for "Hyper Sonic"](https://mb.srb2.org/addons/hyper-sonics-directional-dash.2774/) (modified unlocking method)
+- [Sir Thoksalot for "Hyper Sonic"](https://mb.srb2.org/addons/hyper-sonics-directional-dash.2774/) (modified unlocking method and other stuff)
 - [Team Prismatic For "Mystic Realm: Community Edition"](https://mb.srb2.org/addons/the-mystic-realm-community-edition-mrce.8345/) (the things used are code from the hyper music, skincolor and also code from the paper emblems)
 
 The rest of the lua is created by me (hangout stuff, not drowning if super / hyper, the new palletes and part of the hyper sonic stuff like the dark emerald, custom emblems and the super fight stuff)
@@ -54,8 +54,8 @@ Wait for a build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/r
 Right now the build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/releases)" section is outdated from the source but you can always do the other options.
 
 ### Option D
-If I remember correctly, you need a GitHub account for this one, since this option uses the "actions" tab, which creates a new build every time a commit to main is pushed and uploads it as an artifact of the Workflow (i think)
+If I remember correctly, you need a GitHub account for this one, since this option uses the "[Actions](https://github.com/Leonidas4487/SRB2001-RQ/actions)" tab, which creates a new build every time a commit to main is pushed and uploads it as an artifact of the Workflow (i think)
 
-Btw if you find some error or maybe you have a suggestion, leave it here so I can see it! (or i think that's how it works idk)
+Btw if you find some error or maybe you have a suggestion, leave it [here](https://github.com/Leonidas4487/SRB2001-RQ/issues) so I can see it! (or i think that's how it works idk)
 
 If you readed this to the end, thanks for seeing this page! 💙
