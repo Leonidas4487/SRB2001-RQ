@@ -11,7 +11,7 @@ G_AddGametype({
 	rankingtype = GT_COOP,
     headerleftcolor = 123,
 	headerrightcolor = 113,
-    description = "I think it's pretty obvious what you can do here, so, go enjoy it! :D"
+    description = "If no one can do it, then I'll be the one to make hangout great again!"
 })
 
 addHook("PlayerThink", function(player)

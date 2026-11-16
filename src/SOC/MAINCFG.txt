@@ -676,6 +676,704 @@ SkyNum = 1
 SaveGame = true
 SelectHeading = Hangout Stages
 
+Level 44
+Levelname = Blazing Vermilion
+SubTitle = insert texty
+Act = 0
+Keywords = BVZH
+Music = BVZ1
+TypeOfLevel = Hangout
+NextLevel = 45
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 45
+Levelname = Forsaken Square
+SubTitle = insert texty
+Act = 0
+Keywords = FSZH
+Music = FSZ1
+TypeOfLevel = Hangout
+NextLevel = 46
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 46
+Levelname = 'Osphere Doomship
+SubTitle = insert texty
+Act = 0
+Keywords = ODZH
+Music = ODZ1
+TypeOfLevel = Hangout
+NextLevel = 47
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 47
+Levelname = Frantic Geode
+SubTitle = insert texty
+Act = 0
+Keywords = FGZH
+Music = FGZ1
+TypeOfLevel = Hangout
+NextLevel = 48
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 48
+Levelname = Hidden Palace
+SubTitle = insert texty
+Act = 0
+Keywords = HPZH
+Music = HPZ1
+TypeOfLevel = Hangout
+NextLevel = 49
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 49
+Levelname = Ween-a-Trickery
+SubTitle = insert texty
+Act = 0
+Keywords = WATZH
+Music = WATZ1
+TypeOfLevel = Hangout
+NextLevel = 50
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 50
+Levelname = Last Holiday
+SubTitle = insert texty
+Act = 0
+Keywords = LHZH
+Music = LHZ1
+TypeOfLevel = Hangout
+NextLevel = 51
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 51
+Levelname = Lovely Air
+SubTitle = insert texty
+Act = 0
+Keywords = LAZH
+Music = LAZ1
+TypeOfLevel = Hangout
+NextLevel = 52
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 52
+Levelname = Knothole Coast
+SubTitle = insert texty
+Act = 0
+Keywords = KCZH
+Music = KCZ1
+TypeOfLevel = Hangout
+NextLevel = 53
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 53
+Levelname = Shattered Nightmares
+SubTitle = insert texty
+Act = 0
+Keywords = SNZH
+Music = SNZ1
+TypeOfLevel = Hangout
+NextLevel = 54
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 54
+Levelname = Fortress Yolk
+SubTitle = insert texty
+Act = 0
+Keywords = FYZH
+Music = FYZ1
+TypeOfLevel = Hangout
+NextLevel = 55
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 55
+Levelname = Deserted Valley
+SubTitle = insert texty
+Act = 0
+Keywords = DVZH
+Music = DVZ1
+TypeOfLevel = Hangout
+NextLevel = 56
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 56
+Levelname = Jungle Woods
+SubTitle = insert texty
+Act = 0
+Keywords = JWZH
+Music = JWZ1
+TypeOfLevel = Hangout
+NextLevel = 57
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 57
+Levelname = Angel's Heaven
+SubTitle = insert texty
+Act = 0
+Keywords = AHZH
+Music = AHZ1
+TypeOfLevel = Hangout
+NextLevel = 58
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 58
+Levelname = Passing Calendar
+SubTitle = insert texty
+Act = 0
+Keywords = PCZH
+Music = PCZ1
+TypeOfLevel = Hangout
+NextLevel = 59
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+Level 59
+Levelname = Alien's Crib
+SubTitle = insert texty
+Act = 0
+Keywords = ACZH
+Music = ACZ1
+TypeOfLevel = Hangout
+NextLevel = 39
+SkyNum = 1
+SaveGame = true
+SelectHeading = Hangout Stages
+
+#--MATCH & TAG STAGES--
+Level 60
+Levelname = Sunset Flowers
+SubTitle = insert texty
+Act = 0
+Keywords = SFZMT
+Music = SFZ1
+NextLevel = 61
+TypeOfLevel = Match,Tag
+SkyNum = 4
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 61
+Levelname = Forgotten Hardware
+SubTitle = insert texty
+Act = 0
+Keywords = FHZMT
+Music = FHZ1
+NextLevel = 62
+TypeOfLevel = Match,Tag
+SkyNum = 6
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 62
+Levelname = Drenched Caverns
+SubTitle = insert texty
+Act = 0
+Keywords = DCZMT
+Music = DCZ1
+TypeOfLevel = Match,Tag
+NextLevel = 63
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 63
+Levelname = Tubular Tunnels
+SubTitle = insert texty
+Act = 0
+Keywords = TTZMT
+Music = TTZ1
+TypeOfLevel = Match,Tag
+NextLevel = 64
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 64
+Levelname = Cloudy Cliff-Face
+SubTitle = insert texty
+Act = 0
+Keywords = CCFZZMT
+Music = CCFZ1
+TypeOfLevel = Match,Tag
+NextLevel = 65
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 65
+Levelname = Blazing Vermilion
+SubTitle = insert texty
+Act = 0
+Keywords = BVZMT
+Music = BVZ1
+TypeOfLevel = Match,Tag
+NextLevel = 66
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 66
+Levelname = Forsaken Square
+SubTitle = insert texty
+Act = 0
+Keywords = FSZMT
+Music = FSZ1
+TypeOfLevel = Match,Tag
+NextLevel = 67
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 67
+Levelname = 'Osphere Doomship
+SubTitle = insert texty
+Act = 0
+Keywords = ODZMT
+Music = ODZ1
+TypeOfLevel = Match,Tag
+NextLevel = 68
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 68
+Levelname = Frantic Geode
+SubTitle = insert texty
+Act = 0
+Keywords = FGZMT
+Music = FGZ1
+TypeOfLevel = Match,Tag
+NextLevel = 69
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 69
+Levelname = Hidden Palace
+SubTitle = insert texty
+Act = 0
+Keywords = HPZMT
+Music = HPZ1
+TypeOfLevel = Match,Tag
+NextLevel = 70
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 70
+Levelname = Ween-a-Trickery
+SubTitle = insert texty
+Act = 0
+Keywords = WATZMT
+Music = WATZ1
+TypeOfLevel = Match,Tag
+NextLevel = 71
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 71
+Levelname = Last Holiday
+SubTitle = insert texty
+Act = 0
+Keywords = LHZMT
+Music = LHZ1
+TypeOfLevel = Match,Tag
+NextLevel = 72
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 72
+Levelname = Lovely Air
+SubTitle = insert texty
+Act = 0
+Keywords = LAZMT
+Music = LAZ1
+TypeOfLevel = Match,Tag
+NextLevel = 73
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 73
+Levelname = Knothole Coast
+SubTitle = insert texty
+Act = 0
+Keywords = KCZMT
+Music = KCZ1
+TypeOfLevel = Match,Tag
+NextLevel = 74
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 74
+Levelname = Shattered Nightmares
+SubTitle = insert texty
+Act = 0
+Keywords = SNZMT
+Music = SNZ1
+TypeOfLevel = Match,Tag
+NextLevel = 75
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 75
+Levelname = Fortress Yolk
+SubTitle = insert texty
+Act = 0
+Keywords = FYZMT
+Music = FYZ1
+TypeOfLevel = Match,Tag
+NextLevel = 76
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 76
+Levelname = Deserted Valley
+SubTitle = insert texty
+Act = 0
+Keywords = DVZMT
+Music = DVZ1
+TypeOfLevel = Match,Tag
+NextLevel = 77
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 77
+Levelname = Jungle Woods
+SubTitle = insert texty
+Act = 0
+Keywords = JWZMT
+Music = JWZ1
+TypeOfLevel = Match,Tag
+NextLevel = 78
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 78
+Levelname = Angel's Heaven
+SubTitle = insert texty
+Act = 0
+Keywords = AHZMT
+Music = AHZ1
+TypeOfLevel = Match,Tag
+NextLevel = 79
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 79
+Levelname = Passing Calendar
+SubTitle = insert texty
+Act = 0
+Keywords = PCZMT
+Music = PCZ1
+TypeOfLevel = Match,Tag
+NextLevel = 80
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+Level 80
+Levelname = Alien's Crib
+SubTitle = insert texty
+Act = 0
+Keywords = ACZMT
+Music = ACZ1
+TypeOfLevel = Match,Tag
+NextLevel = 60
+SkyNum = 1
+SaveGame = true
+SelectHeading = Match & Tag Stages
+
+#--CAPTURE THE FLAG STAGES--
+Level 81
+Levelname = Sunset Flowers
+SubTitle = insert texty
+Act = 0
+Keywords = SFZCTF
+Music = SFZ1
+NextLevel = 82
+TypeOfLevel = CTF
+SkyNum = 4
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 82
+Levelname = Forgotten Hardware
+SubTitle = insert texty
+Act = 0
+Keywords = FHZCTF
+Music = FHZ1
+NextLevel = 83
+TypeOfLevel = CTF
+SkyNum = 6
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 83
+Levelname = Drenched Caverns
+SubTitle = insert texty
+Act = 0
+Keywords = DCZCTF
+Music = DCZ1
+TypeOfLevel = CTF
+NextLevel = 84
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 84
+Levelname = Tubular Tunnels
+SubTitle = insert texty
+Act = 0
+Keywords = TTZCTF
+Music = TTZ1
+TypeOfLevel = CTF
+NextLevel = 85
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 85
+Levelname = Cloudy Cliff-Face
+SubTitle = insert texty
+Act = 0
+Keywords = CCFZZCTF
+Music = CCFZ1
+TypeOfLevel = CTF
+NextLevel = 86
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 86
+Levelname = Blazing Vermilion
+SubTitle = insert texty
+Act = 0
+Keywords = BVZCTF
+Music = BVZ1
+TypeOfLevel = CTF
+NextLevel = 87
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 87
+Levelname = Forsaken Square
+SubTitle = insert texty
+Act = 0
+Keywords = FSZCTF
+Music = FSZ1
+TypeOfLevel = CTF
+NextLevel = 88
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 88
+Levelname = 'Osphere Doomship
+SubTitle = insert texty
+Act = 0
+Keywords = ODZCTF
+Music = ODZ1
+TypeOfLevel = CTF
+NextLevel = 89
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 89
+Levelname = Frantic Geode
+SubTitle = insert texty
+Act = 0
+Keywords = FGZCTF
+Music = FGZ1
+TypeOfLevel = CTF
+NextLevel = 90
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 90
+Levelname = Hidden Palace
+SubTitle = insert texty
+Act = 0
+Keywords = HPZCTF
+Music = HPZ1
+TypeOfLevel = CTF
+NextLevel = 91
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 91
+Levelname = Ween-a-Trickery
+SubTitle = insert texty
+Act = 0
+Keywords = WATZCTF
+Music = WATZ1
+TypeOfLevel = CTF
+NextLevel = 92
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 92
+Levelname = Last Holiday
+SubTitle = insert texty
+Act = 0
+Keywords = LHZCTF
+Music = LHZ1
+TypeOfLevel = CTF
+NextLevel = 93
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 93
+Levelname = Lovely Air
+SubTitle = insert texty
+Act = 0
+Keywords = LAZCTF
+Music = LAZ1
+TypeOfLevel = CTF
+NextLevel = 94
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 94
+Levelname = Knothole Coast
+SubTitle = insert texty
+Act = 0
+Keywords = KCZCTF
+Music = KCZ1
+TypeOfLevel = CTF
+NextLevel = 95
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 95
+Levelname = Shattered Nightmares
+SubTitle = insert texty
+Act = 0
+Keywords = SNZCTF
+Music = SNZ1
+TypeOfLevel = CTF
+NextLevel = 96
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 96
+Levelname = Fortress Yolk
+SubTitle = insert texty
+Act = 0
+Keywords = FYZCTF
+Music = FYZ1
+TypeOfLevel = CTF
+NextLevel = 97
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 97
+Levelname = Deserted Valley
+SubTitle = insert texty
+Act = 0
+Keywords = DVZCTF
+Music = DVZ1
+TypeOfLevel = CTF
+NextLevel = 98
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 98
+Levelname = Jungle Woods
+SubTitle = insert texty
+Act = 0
+Keywords = JWZCTF
+Music = JWZ1
+TypeOfLevel = CTF
+NextLevel = 99
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level 99
+Levelname = Angel's Heaven
+SubTitle = insert texty
+Act = 0
+Keywords = AHZCTF
+Music = AHZ1
+TypeOfLevel = CTF
+NextLevel = A8
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level A8
+Levelname = Passing Calendar
+SubTitle = insert texty
+Act = 0
+Keywords = PCZCTF
+Music = PCZ1
+TypeOfLevel = CTF
+NextLevel = A9
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
+Level A9
+Levelname = Alien's Crib
+SubTitle = insert texty
+Act = 0
+Keywords = ACZCTF
+Music = ACZ1
+TypeOfLevel = CTF
+NextLevel = 81
+SkyNum = 1
+SaveGame = true
+SelectHeading = Capture The Flag Stages
+
 #--SPECIAL STAGEES--
 Level B1
 Levelname = Special Stage
@@ -824,14 +1522,14 @@ Type = Time
 Var = 60*TICRATE
 MapNum = 1
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 240
 MapNum = 1
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Sunset Flowers Zone Act 2--
 Emblem
@@ -879,14 +1577,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 2
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 2
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Sunset Flowers Zone Act 3--
 Emblem
@@ -894,14 +1592,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 3
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 3
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Forgotten Hardware Zone Act 1--
 Emblem
@@ -949,14 +1647,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 4
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 4
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Forgotten Hardware Zone Act 2--
 Emblem
@@ -1004,14 +1702,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 5
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 5
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Forgotten Hardware Zone Act 3--
 Emblem
@@ -1019,14 +1717,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 6
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 6
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Drenched Caverns Zone Act 1--
 Emblem
@@ -1074,14 +1772,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 7
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 7
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Drenched Caverns Zone Act 2--
 Emblem
@@ -1129,14 +1827,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 8
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 8
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Drenched Caverns Zone Act 3--
 Emblem
@@ -1144,14 +1842,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 9
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 9
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Tubular Tunnels Zone Act 1--
 Emblem
@@ -1199,14 +1897,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 10
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 10
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Tubular Tunnels Zone Act 2--
 Emblem
@@ -1254,14 +1952,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 11
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 11
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Tubular Tunnels Zone Act 3--
 Emblem
@@ -1269,14 +1967,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 12
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 12
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Cloudy Cliff-Face Zone Act 1--
 Emblem
@@ -1324,14 +2022,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 13
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 13
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Cloudy Cliff-Face Zone Act 2--
 Emblem
@@ -1379,14 +2077,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 14
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 14
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Cloudy Cliff-Face Zone Act 3--
 Emblem
@@ -1394,14 +2092,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 15
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 15
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Blazing Vermilion Zone Act 1--
 Emblem
@@ -1449,14 +2147,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 16
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 16
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Blazing Vermilion Zone Act 2--
 Emblem
@@ -1504,14 +2202,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 17
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 17
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Blazing Vermilion Zone Act 3--
 Emblem
@@ -1519,14 +2217,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 18
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 18
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Forsaken Square Zone Act 1--
 Emblem
@@ -1574,14 +2272,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 19
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 19
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Forsaken Square Zone Act 2--
 Emblem
@@ -1629,14 +2327,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 20
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 20
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Forsaken Square Zone Act 3--
 Emblem
@@ -1644,14 +2342,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 21
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 21
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--'Osphere Doomship Zone Act 1--
 Emblem
@@ -1699,14 +2397,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 22
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 22
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--'Osphere Doomship Zone Act 2--
 Emblem
@@ -1754,14 +2452,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 23
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 23
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--'Osphere Doomship Zone Act 3--
 Emblem
@@ -1769,14 +2467,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 24
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 24
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Frantic Geode Zone Act 1--
 Emblem
@@ -1824,14 +2522,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 25
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 25
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Frantic Geode Zone Act 2--
 Emblem
@@ -1879,14 +2577,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 26
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 26
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Frantic Geode Zone Act 3--
 Emblem
@@ -1894,14 +2592,14 @@ Type = Time
 Var = 35*TICRATE
 MapNum = 27
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Score
 Var = 10000
 MapNum = 27
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 #--Frantic Geode Zone Act 4--
 Emblem
@@ -1909,15 +2607,22 @@ Hint = You finally defeated that evil egg-head! Get this emblem as your reward!
 Type = Global
 Tag = 0
 MapNum = 28
-Sprite = S
-Color = SKINCOLOR_GOLDEN
+Sprite = F
+Color = SKINCOLOR_NOBLE
 
 Emblem
 Type = Time
 Var = 35*TICRATE
 MapNum = 28
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
+
+Emblem
+Type = Score
+Var = 10000
+MapNum = 28
+Sprite = S
+Color = SKINCOLOR_BOULDER
 
 #--Final Fright--
 Emblem
@@ -1925,21 +2630,14 @@ Type = Score
 Var = 10000
 MapNum = A1
 Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_BOULDER
 
 Emblem
 Type = Time
 Var = 1000*TICRATE
 MapNum = A1
 Sprite = T
-Color = SKINCOLOR_CLOUDY
-
-Emblem
-Type = Score
-Var = 10000
-MapNum = 28
-Sprite = S
-Color = SKINCOLOR_BROWN
+Color = SKINCOLOR_SILVER
 
 #--Credits--
 Emblem
@@ -1948,7 +2646,7 @@ Type = Global
 Tag = 0
 MapNum = A2
 Sprite = S
-Color = SKINCOLOR_GOLDEN
+Color = SKINCOLOR_NOBLE
 
 #--Hidden Palace Zone--
 Emblem
@@ -1996,14 +2694,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 29
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 29
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Ween-a-Trickery Zone--
 Emblem
@@ -2051,14 +2749,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 30
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 30
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Last Holiday Zone--
 Emblem
@@ -2106,14 +2804,14 @@ Type = Time
 Var = 143*TICRATE
 MapNum = 31
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 575
 MapNum = 31
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Lovely Air Zone--
 Emblem
@@ -2161,14 +2859,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 32
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 32
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Knothole Coast Zone--
 Emblem
@@ -2216,14 +2914,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 33
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 33
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Shattered Nightmares Zone--
 Emblem
@@ -2271,14 +2969,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 34
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 34
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Fortress Yolk Zone--
 Emblem
@@ -2326,14 +3024,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 35
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 35
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Deserted Valley Zone--
 Emblem
@@ -2381,14 +3079,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 36
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 36
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Jungle Woods Zone--
 Emblem
@@ -2436,14 +3134,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 37
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 37
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Angel's Heaven Zone--
 Emblem
@@ -2491,14 +3189,14 @@ Type = Time
 Var = 100*TICRATE
 MapNum = 38
 Sprite = T
-Color = SKINCOLOR_CLOUDY
+Color = SKINCOLOR_SILVER
 
 Emblem
 Type = Rings
 Var = 200
 MapNum = 38
 Sprite = R
-Color = SKINCOLOR_SANDY
+Color = SKINCOLOR_GOLD
 
 #--Unlockables & Conditions--
 Unlockable 1
