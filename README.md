@@ -30,16 +30,13 @@ For now, the only zone complete at the time is  "Sunset Flowers Zone" but, if yo
 - 'Osphere Doomship Zone
 - Frantic Geode Zone
 
-I will NOT list some of the exclusive stuff or unlockable/secret levels from this map pack because It would ruin the surprises, but if you want a hint, then see the credits below.
+I will NOT list some of the exclusive stuff or unlockable/secret levels from this map pack because It would ruin the surprises, but if you want a hint of 'em, then see the credits below.
 
 ## Credits and Assets (SPOILERS FOR THE MAP PACK)
-Things that I used for this project:
-- [NeonSRB2 for "More and Better Super Forms"](https://mb.srb2.org/addons/more-and-better-super-forms.1330/)
-- [TheLastKitchenGun for "Super Sparkles"](https://mb.srb2.org/addons/super-sparkles.4111/)
-- [ClovesCloestarSRB2 for "New Springs!"](https://mb.srb2.org/addons/new-springs.8942/) (used for different powers of springs)
-- [TehRealSalt for "Jump Leniency"](https://mb.srb2.org/addons/jump-leniency.2821/)
-- [Sir Thoksalot for "Hyper Sonic"](https://mb.srb2.org/addons/hyper-sonics-directional-dash.2774/) (modified)
-- [Team Prismatic For "Mystic Realm: Community Edition"](https://mb.srb2.org/addons/the-mystic-realm-community-edition-mrce.8345/) (used for hyper sonic flashing skincolor and music change code)
+Things that I used/borrowed for this project:
+- [ClovesCloestarSRB2 for "New Springs!"](https://mb.srb2.org/addons/new-springs.8942/) (using it for adding more variants of the classic 3 colored springs)
+- [Sir Thoksalot for "Hyper Sonic"](https://mb.srb2.org/addons/hyper-sonics-directional-dash.2774/) (modified unlocking method)
+- [Team Prismatic For "Mystic Realm: Community Edition"](https://mb.srb2.org/addons/the-mystic-realm-community-edition-mrce.8345/) (the things used are code from the hyper music, skincolor and also code from the paper emblems)
 
 The rest of the lua is created by me (hangout stuff, not drowning if super / hyper, the new palletes and part of the hyper sonic stuff like the dark emerald, custom emblems and the super fight stuff)
 
@@ -50,12 +47,15 @@ To get the latest version of this map pack, you have 3 options:
 Download the Source and execute the "build_RQ.bat" file inside it, this will build you a .pk3 file with the map pack itself! Btw, this is a modified version of the "[build_MRCE.bat](https://gitlab.com/team-prismatic/mystic-realm-ce/-/blob/next/build_MRCE.bat?ref_type=heads)" from the [MRCE GitLab](https://gitlab.com/team-prismatic/mystic-realm-ce/), so credits to them!
 
 ### Option B
-Download the Source and (inside the src folder) zip up the all the files into a .zip and rename the file extension to .pk3!
+Download the Source and (inside the src folder) zip up the all the files into a .zip and rename the file extension to .pk3
 
 ### Option C
 Wait for a build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/releases)" section and download it!
 Right now the build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/releases)" section is outdated from the source but you can always do the other options.
 
+### Option D
+If I remember correctly, you need a GitHub account for this one, since this option uses the "actions" tab, which creates a new build every time a commit to main is pushed and uploads it as an artifact of the Workflow (i think)
+
 Btw if you find some error or maybe you have a suggestion, leave it here so I can see it! (or i think that's how it works idk)
 
-If you readed this to the end, thanks for watching this project! 💙
+If you readed this to the end, thanks for seeing this page! 💙
