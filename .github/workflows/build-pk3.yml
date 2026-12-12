@@ -31,9 +31,10 @@ jobs:
             echo "Source folder not found: ${{ env.SOURCE_FOLDER }}"
             exit 1
           fi
-          mkdir -p build
-          cd "${{ env.SOURCE_FOLDER }}"
-          zip -r "../build/${{ steps.pk3.outputs.filename }}" . -x "*.git*" -x "*.DS_Store"
+
+          mkdir -p "$GITHUB_WORKSPACE/build"
+          cd "$GITHUB_WORKSPACE/${{ env.SOURCE_FOLDER }}"
+          zip -r "$GITHUB_WORKSPACE/build/${{ steps.pk3.outputs.filename }}" . -x "*.git*" -x "*.DS_Store"
 
       - name: Upload .pk3 artifact
         uses: actions/upload-artifact@v7
