@@ -87,40 +87,6 @@ addHook("MusicChange", function(om, nm)
 	end
 end)
 
-//from here on this file, everything was made by me
-rawset(_G, "allsuper", 0)
-
-addHook("ThinkFrame", do
-    for player in players.iterate
-        if allsuper == 1 then
-            if not (player.charflags & SF_SUPER) then
-                player.charflags = $1 | SF_SUPER
-            end
-        elseif allsuper == 0 then
-            if (player.charflags & SF_SUPER) then
-                if not (player.charflags & SF_SUPER) then
-                    player.charflags = $1 & !SF_SUPER
-                end
-            end
-        end
-    end
-end)
-
-//You can just read the "CONS_Printf" to see what it does, it's very selfexplaining
-COM_AddCommand("dr_transall", function(player, arg)
-    allsuper = 1
-	S_StartSound(player.mo, sfx_supert)
-    CONS_Printf(player, "You now have transformation privileges! (effects last until exiting save file)")
-    return
-end, COM_ADMIN)
-
-COM_AddCommand("dr_transnone", function(player, arg)
-    allsuper = 0
-	S_StartSound(player.mo, sfx_adderr)
-    CONS_Printf(player, "Revoked transformation privileges... (effects won't work until exiting save file)")
-    return
-end, COM_ADMIN)
-
 COM_AddCommand("dr_forcenone", function(player, arg)
     player.rings = 0
 	S_StartSound(player.mo, sfx_antiri)
@@ -161,15 +127,16 @@ addHook("TouchSpecial", function(token, p)
     if p.valid and p.player and p.health and not p.bot or p.spectator then
         if All7Emeralds(emeralds) then
         p.player.rings = $ + 50
+        print("\x88"+"+50 Rings!")
         end
     end
 end, MT_TOKEN)
 
 addHook("PlayerThink", function(player)
-    if (gamestate == GS_LEVEL) and player.powers[pw_super] then	
+    if (gamestate == GS_LEVEL) and player.powers[pw_super] then
         if player.powers[pw_underwater] < 29*TICRATE then
             player.powers[pw_underwater] = 30*TICRATE
-        end   
+        end
         if player.powers[pw_spacetime] < 29*TICRATE then
             player.powers[pw_spacetime] = 30*TICRATE
         end

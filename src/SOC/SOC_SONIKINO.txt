@@ -6,7 +6,7 @@ Object MT_SONIKINO
 #$NotAngled
 #$Arg0 Cosmetic(s)
 #$Arg0Type 11
-#$Arg0Enum { 0 = "Default"; 1 = "Sunset Flowers 2"; 2 = "Forgotten Hardware 1"; 3 = "Forgotten Hardware 2"; 4 = "Drenched Caverns 1"; 5 = "Drenched Caverns 2"; 6 = "Tubular Tunnels 1"; 7 = "Tubular Tunnels 2"; 8 = "Cloudy Cliff-Face 1"; 9 = "Cloudy Cliff-Face 2"; 10 = "Blazing Vermilion 1"; 11 = "Blazing Vermilion 2"; 12 = "Forsaken Square 1"; 13 = "Forsaken Square 2"; 14 = "'Osphere Doomship 1"; 15 = "'Osphere Doomship 2"; 16 = "Frantic Geode 1"; 17 = "Frantic Geode 2"; 18 = "Frantic Geode 4"; }
+#$Arg0Enum { 0 = "Default / Sunset Flowers 1"; 1 = "Sunset Flowers 2"; 2 = "Forgotten Hardware 1"; 3 = "Forgotten Hardware 2"; 4 = "Drenched Caverns 1"; 5 = "Drenched Caverns 2"; 6 = "Tubular Tunnels 1"; 7 = "Tubular Tunnels 2"; 8 = "Cloudy Cliff-Face 1"; 9 = "Cloudy Cliff-Face 2"; 10 = "Blazing Vermilion 1"; 11 = "Blazing Vermilion 2"; 12 = "Forsaken Square 1"; 13 = "Forsaken Square 2"; 14 = "'Osphere Doomship 1"; 15 = "'Osphere Doomship 2"; 16 = "Frantic Geode 1"; 17 = "Frantic Geode 2"; 18 = "Frantic Geode 4"; 19 = "Hidden Palace 1"; 20 = "Hidden Palace 2"; 21 = "Ween-A-Trickery 1"; 22 = "Ween-A-Trickery 2"; 23 = "Last Holiday 1"; 24 = "Last Holiday 2"; 25 = "Lovely Air 1"; 26 = "Lovely Air 2"; 27 = "Knothole Coast 1"; 28 = "Knothole Coast 2"; 29 = "Shattered Nightmares 1"; 30 = "Shattered Nightmares 2"; 31 = "Fortress Yolk 1"; 32 = "Fortress Yolk 2"; 33 = "Deserted Valley 1"; 34 = "Deserted Valley 2"; 35 = "Jungle Woods 1"; 36 = "Jungle Woods 2"; 37 = "Angel's Heaven 1"; 38 = "Angel's Heaven 2";}
 MapThingNum = 3558
 SpawnState = S_SONKIDLE1
 SpawnHealth = 1000

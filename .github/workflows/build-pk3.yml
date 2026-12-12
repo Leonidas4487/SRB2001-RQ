@@ -19,7 +19,7 @@ jobs:
 
       - name: Short SHA
         id: sha
-        run: echo "short_sha=${GITHUB_SHA::10}" >> "$GITHUB_OUTPUT"
+        run: echo "short_sha=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
 
       - name: Build it
         id: pk3
@@ -31,7 +31,6 @@ jobs:
             echo "Source folder not found: ${{ env.SOURCE_FOLDER }}"
             exit 1
           fi
-
           mkdir -p build
           cd "${{ env.SOURCE_FOLDER }}"
           zip -r "../build/${{ steps.pk3.outputs.filename }}" . -x "*.git*" -x "*.DS_Store"

@@ -1,51 +1,103 @@
-freeslot("MT_CUSEMB", "SPR_SOMB", "SPR_SOTN", "SFX_CUSEMB", 
-"S_SOMBADV01", "S_SOMBADV02", "S_SOMBADV03", "S_SOMBADV04", "S_SOMBADV05", 
-"S_SOMBADV06", "S_SOMBADV07", "S_SOMBADV08", "S_SOMBADV09", "S_SOMBADV10", 
-"S_SOMBADV11", "S_SOMBADV12", "S_SOMBADV13", "S_SOMBADV14", "S_SOMBADV15", 
-"S_SOMBADV16", "S_SOMBADV17", "S_SOMBADV18", "S_SOMBADV19",
-"MT_SONIKINO",
-"SPR_SONK", "S_SONKIDLE1", "S_SONKIDLE2", "S_SONKIDLE3",
-"SPR_SFZ2", "S_SONKSFZ21", "S_SONKSFZ22", "S_SONKSFZ23",
-"SPR_FHZ1", "S_SONKFHZ11", "S_SONKFHZ12", "S_SONKFHZ13",
-"SPR_FHZ2", "S_SONKFHZ21", "S_SONKFHZ22", "S_SONKFHZ23",
-"SPR_DCZ1", "S_SONKDCZ11", "S_SONKDCZ12", "S_SONKDCZ13",
-"SPR_DCZ2", "S_SONKDCZ21", "S_SONKDCZ22", "S_SONKDCZ23",
-"SPR_TTZ1", "S_SONKTTZ11", "S_SONKTTZ12", "S_SONKTTZ13",
-"SPR_TTZ2", "S_SONKTTZ21", "S_SONKTTZ22", "S_SONKTTZ23",
-"SPR_CFZ1", "S_SONKCCFZ11", "S_SONKCCFZ12", "S_SONKCCFZ13",
-"SPR_CFZ2", "S_SONKCCFZ21", "S_SONKCCFZ22", "S_SONKCCFZ23",
-"SPR_BVZ1", "S_SONKBVZ11", "S_SONKBVZ12", "S_SONKBVZ13",
-"SPR_BVZ2", "S_SONKBVZ21", "S_SONKBVZ22", "S_SONKBVZ23",
-"SPR_FSZ1", "S_SONKFSZ11", "S_SONKFSZ12", "S_SONKFSZ13",
-"SPR_FSZ2", "S_SONKFSZ21", "S_SONKFSZ22", "S_SONKFSZ23",
-"SPR_ODZ1", "S_SONKODZ11", "S_SONKODZ12", "S_SONKODZ13",
-"SPR_ODZ2", "S_SONKODZ21", "S_SONKODZ22", "S_SONKODZ23",
-"SPR_FGZ1", "S_SONKFGZ11", "S_SONKFGZ12", "S_SONKFGZ13",
-"SPR_FGZ2", "S_SONKFGZ21", "S_SONKFGZ22", "S_SONKFGZ23",
-"SPR_FGZ4", "S_SONKFGZ41", "S_SONKFGZ42", "S_SONKFGZ43",
-//Space from LHZ
-"SPR_LHZ1", "S_SONKLHZ11", "S_SONKLHZ12", "S_SONKLHZ13",
-"SPR_LHZ2", "S_SONKLHZ21", "S_SONKLHZ22", "S_SONKLHZ23")
+freeslot("MT_CUSEMB", "SPR_SOMB", "SPR_SOTN", "SFX_CUSEMB", //Emblem stuff
+"S_SOMBADV01", "S_SOMBADV02", //Sunset Flowers Zone Act 1 & 2
+"S_SOMBADV03", "S_SOMBADV04", //Forgotten Hardware Zone Act 1 & 2
+"S_SOMBADV05", "S_SOMBADV06", //Drenched Caverns Zone Act 1 & 2
+"S_SOMBADV07", "S_SOMBADV08", //Tubular Tunnels Zone Act 1 & 2
+"S_SOMBADV09", "S_SOMBADV10", //Cloudy Cliff-Face Zone Act 1 & 2
+"S_SOMBADV11", "S_SOMBADV12", //Blazing Vermilion Zone Act 1 & 2
+"S_SOMBADV13", "S_SOMBADV14", //Forsaken Square Zone Act 1 & 2
+"S_SOMBADV15", "S_SOMBADV16", //'Osphere Doomship Zone Act 1 & 2
+"S_SOMBADV17", "S_SOMBADV18", "S_SOMBADV19", //Frantic Geode Zone Act 1, 2 & 4
+"S_SOMBADV20", "S_SOMBADV21", //Hidden Palace Zone Act 1 & 2
+"S_SOMBADV22", "S_SOMBADV23", //Ween-a-Trickery Zone Act 1 & 2
+"S_SOMBADV24", "S_SOMBADV25", //Last Holiday Zone Act 1 & 2
+"S_SOMBADV26", "S_SOMBADV27", //Lovely Air Zone Act 1 & 2
+"S_SOMBADV28", "S_SOMBADV29", //Knothole Coast Zone Act 1 & 2
+"S_SOMBADV30", "S_SOMBADV31", //Shattered Nightmares Zone Act 1 & 2
+"S_SOMBADV32", "S_SOMBADV33", //Fortress Yolk Zone Act 1 & 2
+"S_SOMBADV34", "S_SOMBADV35", //Deserted Valley Zone Act 1 & 2
+"S_SOMBADV36", "S_SOMBADV37", //Jungle Woods Zone Act 1 & 2
+"S_SOMBADV38", "S_SOMBADV39", //Angel's Heaven Zone Act 1 & 2
+"MT_SONIKINO", //Sonikino!
+"SPR_SONK", "S_SONKIDLE1", "S_SONKIDLE2", "S_SONKIDLE3", //Normal or Sunset Flowers Zone Act 1
+"SPR_SFZ2", "S_SONKSFZ21", "S_SONKSFZ22", "S_SONKSFZ23", //Sunset Flowers Zone Act 2
+"SPR_FHZ1", "S_SONKFHZ11", "S_SONKFHZ12", "S_SONKFHZ13", //Forgotten Hardware Zone Act 1
+"SPR_FHZ2", "S_SONKFHZ21", "S_SONKFHZ22", "S_SONKFHZ23", //Forgotten Hardware Zone Act 2
+"SPR_DCZ1", "S_SONKDCZ11", "S_SONKDCZ12", "S_SONKDCZ13", //Drenched Caverns Zone Act 1
+"SPR_DCZ2", "S_SONKDCZ21", "S_SONKDCZ22", "S_SONKDCZ23", //Drenched Caverns Zone Act 2
+"SPR_TTZ1", "S_SONKTTZ11", "S_SONKTTZ12", "S_SONKTTZ13", //Tubular Tunnels Zone Act 1
+"SPR_TTZ2", "S_SONKTTZ21", "S_SONKTTZ22", "S_SONKTTZ23", //Tubular Tunnels Zone Act 2
+"SPR_CFZ1", "S_SONKCCFZ11", "S_SONKCCFZ12", "S_SONKCCFZ13", //Cloudy Cliff-Face Zone Act 1
+"SPR_CFZ2", "S_SONKCCFZ21", "S_SONKCCFZ22", "S_SONKCCFZ23", //Cloudy Cliff-Face Zone Act 2
+"SPR_BVZ1", "S_SONKBVZ11", "S_SONKBVZ12", "S_SONKBVZ13", //Blazing Vermilion Zone Act 1
+"SPR_BVZ2", "S_SONKBVZ21", "S_SONKBVZ22", "S_SONKBVZ23", //Blazing Vermilion Zone Act 2
+"SPR_FSZ1", "S_SONKFSZ11", "S_SONKFSZ12", "S_SONKFSZ13", //Forsaken Square Zone Act 1
+"SPR_FSZ2", "S_SONKFSZ21", "S_SONKFSZ22", "S_SONKFSZ23", //Forsaken Square Zone Act 2
+"SPR_ODZ1", "S_SONKODZ11", "S_SONKODZ12", "S_SONKODZ13", //'Osphere Doomship Zone Act 1
+"SPR_ODZ2", "S_SONKODZ21", "S_SONKODZ22", "S_SONKODZ23", //'Osphere Doomship Zone Act 2
+"SPR_FGZ1", "S_SONKFGZ11", "S_SONKFGZ12", "S_SONKFGZ13", //Frantic Geode Zone Act 1
+"SPR_FGZ2", "S_SONKFGZ21", "S_SONKFGZ22", "S_SONKFGZ23", //Frantic Geode Zone Act 2
+"SPR_FGZ4", "S_SONKFGZ41", "S_SONKFGZ42", "S_SONKFGZ43", //Frantic Geode Zone Act 4
+"SPR_HPZ1", "S_SONKHPZ11", "S_SONKHPZ12", "S_SONKHPZ13", //Hidden Palace Zone Act 1
+"SPR_HPZ2", "S_SONKHPZ21", "S_SONKHPZ22", "S_SONKHPZ23", //Hidden Palace Zone Act 2
+"SPR_WTZ1", "S_SONKWATZ11", "S_SONKWATZ12", "S_SONKWATZ13", //Ween-a-Trickery Zone Act 1
+"SPR_WTZ2", "S_SONKWATZ21", "S_SONKWATZ22", "S_SONKWATZ23", //Ween-a-Trickery Zone Act 2
+"SPR_LHZ1", "S_SONKLHZ11", "S_SONKLHZ12", "S_SONKLHZ13", //Last Holiday Zone Act 1
+"SPR_LHZ2", "S_SONKLHZ21", "S_SONKLHZ22", "S_SONKLHZ23", //Last Holiday Zone Act 2
+"SPR_LAZ1", "S_SONKLAZ11", "S_SONKLAZ12", "S_SONKLAZ13", //Lovely Air Zone Act 1
+"SPR_LAZ2", "S_SONKLAZ21", "S_SONKLAZ22", "S_SONKLAZ23", //Lovely Air Zone Act 2
+"SPR_KCZ1", "S_SONKKCZ11", "S_SONKKCZ12", "S_SONKKCZ13", //Knothole Coast Zone Act 1
+"SPR_KCZ2", "S_SONKKCZ21", "S_SONKKCZ22", "S_SONKKCZ23", //Knothole Coast Zone Act 2
+"SPR_SNZ1", "S_SONKSNZ11", "S_SONKSNZ12", "S_SONKSNZ13", //Shattered Nightmares Zone Act 1
+"SPR_SNZ2", "S_SONKSNZ21", "S_SONKSNZ22", "S_SONKSNZ23", //Shattered Nightmares Zone Act 2
+"SPR_FYZ1", "S_SONKFYZ11", "S_SONKFYZ12", "S_SONKFYZ13", //Fortress Yolk Zone Act 1
+"SPR_FYZ2", "S_SONKFYZ21", "S_SONKFYZ22", "S_SONKFYZ23", //Fortress Yolk Zone Act 2
+"SPR_DVZ1", "S_SONKDVZ11", "S_SONKDVZ12", "S_SONKDVZ13", //Deserted Valley Zone Act 1
+"SPR_DVZ2", "S_SONKDVZ21", "S_SONKDVZ22", "S_SONKDVZ23", //Deserted Valley Zone Act 2
+"SPR_JWZ1", "S_SONKJWZ11", "S_SONKJWZ12", "S_SONKJWZ13", //Jungle Woods Zone Act 1
+"SPR_JWZ2", "S_SONKJWZ21", "S_SONKJWZ22", "S_SONKJWZ23", //Jungle Woods Zone Act 2
+"SPR_AHZ1", "S_SONKAHZ11", "S_SONKAHZ12", "S_SONKAHZ13", //Angel's Heaven Zone Act 1
+"SPR_AHZ2", "S_SONKAHZ21", "S_SONKAHZ22", "S_SONKAHZ23") //Angel's Heaven Zone Act 2
 
-states[S_SOMBADV01] = { SPR_SOMB, A, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV02] = { SPR_SOMB, B, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV03] = { SPR_SOMB, C, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV04] = { SPR_SOMB, D, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV05] = { SPR_SOMB, E, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV06] = { SPR_SOMB, F, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV07] = { SPR_SOMB, G, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV08] = { SPR_SOMB, H, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV09] = { SPR_SOMB, I, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV10] = { SPR_SOMB, J, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV11] = { SPR_SOMB, K, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV12] = { SPR_SOMB, L, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV13] = { SPR_SOMB, M, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV14] = { SPR_SOMB, N, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV15] = { SPR_SOMB, O, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV16] = { SPR_SOMB, P, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV17] = { SPR_SOMB, Q, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV18] = { SPR_SOMB, R, -1, nil, 0, 0, S_NULL }
-states[S_SOMBADV19] = { SPR_SOMB, S, -1, nil, 0, 0, S_NULL }
+states[S_SOMBADV01] = { SPR_SOMB, A, -1, nil, 0, 0, S_NULL } //Sunset Flowers Zone Act 1
+states[S_SOMBADV02] = { SPR_SOMB, B, -1, nil, 0, 0, S_NULL } //Sunset Flowers Zone Act 2
+states[S_SOMBADV03] = { SPR_SOMB, C, -1, nil, 0, 0, S_NULL } //Forgotten Hardware Zone Act 1
+states[S_SOMBADV04] = { SPR_SOMB, D, -1, nil, 0, 0, S_NULL } //Forgotten Hardware Zone Act 2
+states[S_SOMBADV05] = { SPR_SOMB, E, -1, nil, 0, 0, S_NULL } //Drenched Caverns Zone Act 1
+states[S_SOMBADV06] = { SPR_SOMB, F, -1, nil, 0, 0, S_NULL } //Drenched Caverns Zone Act 2
+states[S_SOMBADV07] = { SPR_SOMB, G, -1, nil, 0, 0, S_NULL } //Tubular Tunnels Zone Act 1
+states[S_SOMBADV08] = { SPR_SOMB, H, -1, nil, 0, 0, S_NULL } //Tubular Tunnels Zone Act 2
+states[S_SOMBADV09] = { SPR_SOMB, I, -1, nil, 0, 0, S_NULL } //Cloudy Cliff-Face Zone Act 1
+states[S_SOMBADV10] = { SPR_SOMB, J, -1, nil, 0, 0, S_NULL } //Cloudy Cliff-Face Zone Act 2
+states[S_SOMBADV11] = { SPR_SOMB, K, -1, nil, 0, 0, S_NULL } //Blazing Vermilion Zone Act 1
+states[S_SOMBADV12] = { SPR_SOMB, L, -1, nil, 0, 0, S_NULL } //Blazing Vermilion Zone Act 2
+states[S_SOMBADV13] = { SPR_SOMB, M, -1, nil, 0, 0, S_NULL } //Forsaken Square Zone Act 1
+states[S_SOMBADV14] = { SPR_SOMB, N, -1, nil, 0, 0, S_NULL } //Forsaken Square Zone Act 2
+states[S_SOMBADV15] = { SPR_SOMB, O, -1, nil, 0, 0, S_NULL } //'Osphere Doomship Zone Act 1
+states[S_SOMBADV16] = { SPR_SOMB, P, -1, nil, 0, 0, S_NULL } //'Osphere Doomship Zone Act 2
+states[S_SOMBADV17] = { SPR_SOMB, Q, -1, nil, 0, 0, S_NULL } //Frantic Geode Zone Act 1
+states[S_SOMBADV18] = { SPR_SOMB, R, -1, nil, 0, 0, S_NULL } //Frantic Geode Zone Act 2
+states[S_SOMBADV19] = { SPR_SOMB, S, -1, nil, 0, 0, S_NULL } //Frantic Geode Zone Act 4
+states[S_SOMBADV20] = { SPR_SOMB, T, -1, nil, 0, 0, S_NULL } //Hidden Palace Zone Act 1
+states[S_SOMBADV21] = { SPR_SOMB, U, -1, nil, 0, 0, S_NULL } //Hidden Palace Zone Act 2
+states[S_SOMBADV22] = { SPR_SOMB, V, -1, nil, 0, 0, S_NULL } //Ween-a-Trickery Zone Act 1
+states[S_SOMBADV23] = { SPR_SOMB, W, -1, nil, 0, 0, S_NULL } //Ween-a-Trickery Zone Act 2
+states[S_SOMBADV24] = { SPR_SOMB, X, -1, nil, 0, 0, S_NULL } //Last Holiday Zone Act 1
+states[S_SOMBADV25] = { SPR_SOMB, Y, -1, nil, 0, 0, S_NULL } //Last Holiday Zone Act 2
+states[S_SOMBADV26] = { SPR_SOMB, Z, -1, nil, 0, 0, S_NULL } //Lovely Air Zone Act 1
+states[S_SOMBADV27] = { SPR_SOMB, 26, -1, nil, 0, 0, S_NULL } //Lovely Air Zone Act 2
+states[S_SOMBADV28] = { SPR_SOMB, 27, -1, nil, 0, 0, S_NULL } //Knothole Coast Zone Act 1
+states[S_SOMBADV29] = { SPR_SOMB, 28, -1, nil, 0, 0, S_NULL } //Knothole Coast Zone Act 2
+states[S_SOMBADV30] = { SPR_SOMB, 29, -1, nil, 0, 0, S_NULL } //Shattered Nightmares Zone Act 1
+states[S_SOMBADV31] = { SPR_SOMB, 30, -1, nil, 0, 0, S_NULL } //Shattered Nightmares Zone Act 2
+states[S_SOMBADV32] = { SPR_SOMB, 31, -1, nil, 0, 0, S_NULL } //Fortress Yolk Zone Act 1
+states[S_SOMBADV33] = { SPR_SOMB, 32, -1, nil, 0, 0, S_NULL } //Fortress Yolk Zone Act 2
+states[S_SOMBADV34] = { SPR_SOMB, 33, -1, nil, 0, 0, S_NULL } //Deserted Valley Zone Act 1
+states[S_SOMBADV35] = { SPR_SOMB, 34, -1, nil, 0, 0, S_NULL } //Deserted Valley Zone Act 2
+states[S_SOMBADV36] = { SPR_SOMB, 35, -1, nil, 0, 0, S_NULL } //Jungle Woods Zone Act 1
+states[S_SOMBADV37] = { SPR_SOMB, 36, -1, nil, 0, 0, S_NULL } //Jungle Woods Zone Act 2
+states[S_SOMBADV38] = { SPR_SOMB, 37, -1, nil, 0, 0, S_NULL } //Angel's Heaven Zone Act 1
+states[S_SOMBADV39] = { SPR_SOMB, 38, -1, nil, 0, 0, S_NULL } //Angel's Heaven Zone Act 2
 
 //Sunset Flowers Zone Act 1
 states[S_SONKIDLE1] = { SPR_SONK, A, 4, nil, 0, 0, S_SONKIDLE2 }
@@ -142,6 +194,26 @@ states[S_SONKFGZ41] = { SPR_FGZ4, A, 4, nil, 0, 0, S_SONKFGZ42 }
 states[S_SONKFGZ42] = { SPR_FGZ4, B, 4, nil, 0, 0, S_SONKFGZ43 }
 states[S_SONKFGZ43] = { SPR_FGZ4, C, 4, nil, 0, 0, S_SONKFGZ41 }
 
+//Hidden Palace Zone Act 1
+states[S_SONKHPZ11] = { SPR_HPZ1, A, 4, nil, 0, 0, S_SONKHPZ12 }
+states[S_SONKHPZ12] = { SPR_HPZ1, B, 4, nil, 0, 0, S_SONKHPZ13 }
+states[S_SONKHPZ13] = { SPR_HPZ1, C, 4, nil, 0, 0, S_SONKHPZ11 }
+
+//Hidden Palace Zone Act 2
+states[S_SONKHPZ21] = { SPR_HPZ2, A, 4, nil, 0, 0, S_SONKHPZ22 }
+states[S_SONKHPZ22] = { SPR_HPZ2, B, 4, nil, 0, 0, S_SONKHPZ23 }
+states[S_SONKHPZ23] = { SPR_HPZ2, C, 4, nil, 0, 0, S_SONKHPZ21 }
+
+//Ween-A-Trickery Zone Act 1
+states[S_SONKWATZ11] = { SPR_WTZ1, A, 4, nil, 0, 0, S_SONKWATZ12 }
+states[S_SONKWATZ12] = { SPR_WTZ1, B, 4, nil, 0, 0, S_SONKWATZ13 }
+states[S_SONKWATZ13] = { SPR_WTZ1, C, 4, nil, 0, 0, S_SONKWATZ11 }
+
+//Ween-A-Trickery Zone Act 2
+states[S_SONKWATZ21] = { SPR_WTZ2, A, 4, nil, 0, 0, S_SONKWATZ22 }
+states[S_SONKWATZ22] = { SPR_WTZ2, B, 4, nil, 0, 0, S_SONKWATZ23 }
+states[S_SONKWATZ23] = { SPR_WTZ2, C, 4, nil, 0, 0, S_SONKWATZ21 }
+
 //Last Holiday Zone Act 1
 states[S_SONKLHZ11] = { SPR_LHZ1, A, 4, nil, 0, 0, S_SONKLHZ12 }
 states[S_SONKLHZ12] = { SPR_LHZ1, B, 4, nil, 0, 0, S_SONKLHZ13 }
@@ -151,6 +223,76 @@ states[S_SONKLHZ13] = { SPR_LHZ1, C, 4, nil, 0, 0, S_SONKLHZ11 }
 states[S_SONKLHZ21] = { SPR_LHZ2, A, 4, nil, 0, 0, S_SONKLHZ22 }
 states[S_SONKLHZ22] = { SPR_LHZ2, B, 4, nil, 0, 0, S_SONKLHZ23 }
 states[S_SONKLHZ23] = { SPR_LHZ2, C, 4, nil, 0, 0, S_SONKLHZ21 }
+
+//Lovely Air Zone Act 1
+states[S_SONKLAZ11] = { SPR_LAZ1, A, 4, nil, 0, 0, S_SONKLAZ12 }
+states[S_SONKLAZ12] = { SPR_LAZ1, B, 4, nil, 0, 0, S_SONKLAZ13 }
+states[S_SONKLAZ13] = { SPR_LAZ1, C, 4, nil, 0, 0, S_SONKLAZ11 }
+
+//Lovely Air Zone Act 2
+states[S_SONKLAZ21] = { SPR_LAZ2, A, 4, nil, 0, 0, S_SONKLAZ22 }
+states[S_SONKLAZ22] = { SPR_LAZ2, B, 4, nil, 0, 0, S_SONKLAZ23 }
+states[S_SONKLAZ23] = { SPR_LAZ2, C, 4, nil, 0, 0, S_SONKLAZ21 }
+
+//Knothole Coast Zone Act 1
+states[S_SONKKCZ11] = { SPR_KCZ1, A, 4, nil, 0, 0, S_SONKKCZ12 }
+states[S_SONKKCZ12] = { SPR_KCZ1, B, 4, nil, 0, 0, S_SONKKCZ13 }
+states[S_SONKKCZ13] = { SPR_KCZ1, C, 4, nil, 0, 0, S_SONKKCZ11 }
+
+//Knothole Coast Zone Act 2
+states[S_SONKKCZ21] = { SPR_KCZ2, A, 4, nil, 0, 0, S_SONKKCZ22 }
+states[S_SONKKCZ22] = { SPR_KCZ2, B, 4, nil, 0, 0, S_SONKKCZ23 }
+states[S_SONKKCZ23] = { SPR_KCZ2, C, 4, nil, 0, 0, S_SONKKCZ21 }
+
+//Shattered Nightmares Zone Act 1
+states[S_SONKSNZ11] = { SPR_SNZ1, A, 4, nil, 0, 0, S_SONKSNZ12 }
+states[S_SONKSNZ12] = { SPR_SNZ1, B, 4, nil, 0, 0, S_SONKSNZ13 }
+states[S_SONKSNZ13] = { SPR_SNZ1, C, 4, nil, 0, 0, S_SONKSNZ11 }
+
+//Shattered Nightmares Zone Act 2
+states[S_SONKSNZ21] = { SPR_SNZ2, A, 4, nil, 0, 0, S_SONKSNZ22 }
+states[S_SONKSNZ22] = { SPR_SNZ2, B, 4, nil, 0, 0, S_SONKSNZ23 }
+states[S_SONKSNZ23] = { SPR_SNZ2, C, 4, nil, 0, 0, S_SONKSNZ21 }
+
+//Fortress Yolk Zone Act 1
+states[S_SONKFYZ11] = { SPR_FYZ1, A, 4, nil, 0, 0, S_SONKFYZ12 }
+states[S_SONKFYZ12] = { SPR_FYZ1, B, 4, nil, 0, 0, S_SONKFYZ13 }
+states[S_SONKFYZ13] = { SPR_FYZ1, C, 4, nil, 0, 0, S_SONKFYZ11 }
+
+//Fortress Yolk Zone Act 2
+states[S_SONKFYZ21] = { SPR_FYZ2, A, 4, nil, 0, 0, S_SONKFYZ22 }
+states[S_SONKFYZ22] = { SPR_FYZ2, B, 4, nil, 0, 0, S_SONKFYZ23 }
+states[S_SONKFYZ23] = { SPR_FYZ2, C, 4, nil, 0, 0, S_SONKFYZ21 }
+
+//Deserted Valley Zone Act 1
+states[S_SONKDVZ11] = { SPR_DVZ1, A, 4, nil, 0, 0, S_SONKDVZ12 }
+states[S_SONKDVZ12] = { SPR_DVZ1, B, 4, nil, 0, 0, S_SONKDVZ13 }
+states[S_SONKDVZ13] = { SPR_DVZ1, C, 4, nil, 0, 0, S_SONKDVZ11 }
+
+//Deserted Valley Zone Act 2
+states[S_SONKDVZ21] = { SPR_DVZ2, A, 4, nil, 0, 0, S_SONKDVZ22 }
+states[S_SONKDVZ22] = { SPR_DVZ2, B, 4, nil, 0, 0, S_SONKDVZ23 }
+states[S_SONKDVZ23] = { SPR_DVZ2, C, 4, nil, 0, 0, S_SONKDVZ21 }
+
+//Jungle Woods Zone Act 1
+states[S_SONKJWZ11] = { SPR_JWZ1, A, 4, nil, 0, 0, S_SONKJWZ12 }
+states[S_SONKJWZ12] = { SPR_JWZ1, B, 4, nil, 0, 0, S_SONKJWZ13 }
+states[S_SONKJWZ13] = { SPR_JWZ1, C, 4, nil, 0, 0, S_SONKJWZ11 }
+
+//Jungle Woods Zone Act 2
+states[S_SONKJWZ21] = { SPR_JWZ2, A, 4, nil, 0, 0, S_SONKJWZ22 }
+states[S_SONKJWZ22] = { SPR_JWZ2, B, 4, nil, 0, 0, S_SONKJWZ23 }
+states[S_SONKJWZ23] = { SPR_JWZ2, C, 4, nil, 0, 0, S_SONKJWZ21 }
+
+//Angel's Heaven Zone Act 1
+states[S_SONKAHZ11] = { SPR_AHZ1, A, 4, nil, 0, 0, S_SONKAHZ12 }
+states[S_SONKAHZ12] = { SPR_AHZ1, B, 4, nil, 0, 0, S_SONKAHZ13 }
+states[S_SONKAHZ13] = { SPR_AHZ1, C, 4, nil, 0, 0, S_SONKAHZ11 }
+
+//Angel's Heaven Zone Act 2
+states[S_SONKAHZ21] = { SPR_AHZ2, A, 4, nil, 0, 0, S_SONKAHZ22 }
+states[S_SONKAHZ22] = { SPR_AHZ2, B, 4, nil, 0, 0, S_SONKAHZ23 }
+states[S_SONKAHZ23] = { SPR_AHZ2, C, 4, nil, 0, 0, S_SONKAHZ21 }
 
 sfxinfo[sfx_cusemb] = {
         singular = false,
@@ -167,16 +309,26 @@ if not luabanks then
 end
 
 //Storing emblems
-local EMBLEM_SLOT = 1
-local EMBLEM_COUNT = 40 --change later to adjust to actual count of emblems (template)
+//Bank slot 1: emblems 1-32 (bits 0-31)
+//Bank slot 2: emblems 33-39 (bits 0-6)
+local EMBLEM_SLOT_LOW = 1
+local EMBLEM_SLOT_HIGH = 2
+local EMBLEM_COUNT = 39
 
-//checks if you obtain emblem "idk"
+
+//checks if you obtain emblem
 local function hasEmblem(idx)
     if idx < 1 or idx > EMBLEM_COUNT then
         return false
     end
-    local bit = idx - 1  -- convert to 0-based bit
-    return (luabanks[EMBLEM_SLOT] & (1 << bit)) ~= 0
+
+    if idx <= 32 then
+        local bit = idx - 1
+        return (luabanks[EMBLEM_SLOT_LOW] & (1 << bit)) ~= 0
+    else
+        local bit = idx - 33
+        return (luabanks[EMBLEM_SLOT_HIGH] & (1 << bit)) ~= 0
+    end
 end
 
 //this sets the emblem to true or false depending if you got it or not :)
@@ -184,450 +336,215 @@ local function setEmblem(idx, value)
     if idx < 1 or idx > EMBLEM_COUNT then
         return
     end
-    local bit = idx - 1
-    local mask = 1 << bit
-    if value then
-        luabanks[EMBLEM_SLOT] = luabanks[EMBLEM_SLOT] | mask
+
+    local bankSlot
+    local bit
+
+    if idx <= 32 then
+        bankSlot = EMBLEM_SLOT_LOW
+        bit = idx - 1
     else
-        luabanks[EMBLEM_SLOT] = luabanks[EMBLEM_SLOT] & ~mask
+        bankSlot = EMBLEM_SLOT_HIGH
+        bit = idx - 33
     end
-    -- Update globals for existing code
-    rawset(_G, "sonk1", hasEmblem(1) and 1 or 0)
-    rawset(_G, "sonk2", hasEmblem(2) and 1 or 0)
-    rawset(_G, "sonk3", hasEmblem(3) and 1 or 0)
-	rawset(_G, "sonk4", hasEmblem(4) and 1 or 0)
-	rawset(_G, "sonk5", hasEmblem(5) and 1 or 0)
-	rawset(_G, "sonk6", hasEmblem(6) and 1 or 0)
-	rawset(_G, "sonk7", hasEmblem(7) and 1 or 0)
-	rawset(_G, "sonk8", hasEmblem(8) and 1 or 0)
-	rawset(_G, "sonk9", hasEmblem(9) and 1 or 0)
-	rawset(_G, "sonk10", hasEmblem(10) and 1 or 0)
-	rawset(_G, "sonk11", hasEmblem(11) and 1 or 0)
-	rawset(_G, "sonk12", hasEmblem(12) and 1 or 0)
-	rawset(_G, "sonk13", hasEmblem(13) and 1 or 0)
-	rawset(_G, "sonk14", hasEmblem(14) and 1 or 0)
-	rawset(_G, "sonk15", hasEmblem(15) and 1 or 0)
-	rawset(_G, "sonk16", hasEmblem(16) and 1 or 0)
-	rawset(_G, "sonk17", hasEmblem(17) and 1 or 0)
-	rawset(_G, "sonk18", hasEmblem(18) and 1 or 0)
-	rawset(_G, "sonk19", hasEmblem(19) and 1 or 0)
+
+    local mask = 1 << bit
+
+    if value then
+        luabanks[bankSlot] = luabanks[bankSlot] | mask
+    else
+        luabanks[bankSlot] = luabanks[bankSlot] & ~mask
+    end
+
+    //Update globals for existing code
+    for i = 1, EMBLEM_COUNT do
+        rawset(_G, "sonk" .. i, hasEmblem(i) and 1 or 0)
+    end
 end
 
-//intializes the stuff
-rawset(_G, "sonk1", hasEmblem(1) and 1 or 0)
-rawset(_G, "sonk2", hasEmblem(2) and 1 or 0)
-rawset(_G, "sonk3", hasEmblem(3) and 1 or 0)
-rawset(_G, "sonk4", hasEmblem(4) and 1 or 0)
-rawset(_G, "sonk5", hasEmblem(5) and 1 or 0)
-rawset(_G, "sonk6", hasEmblem(6) and 1 or 0)
-rawset(_G, "sonk7", hasEmblem(7) and 1 or 0)
-rawset(_G, "sonk8", hasEmblem(8) and 1 or 0)
-rawset(_G, "sonk9", hasEmblem(9) and 1 or 0)
-rawset(_G, "sonk10", hasEmblem(10) and 1 or 0)
-rawset(_G, "sonk11", hasEmblem(11) and 1 or 0)
-rawset(_G, "sonk12", hasEmblem(12) and 1 or 0)
-rawset(_G, "sonk13", hasEmblem(13) and 1 or 0)
-rawset(_G, "sonk14", hasEmblem(14) and 1 or 0)
-rawset(_G, "sonk15", hasEmblem(15) and 1 or 0)
-rawset(_G, "sonk16", hasEmblem(16) and 1 or 0)
-rawset(_G, "sonk17", hasEmblem(17) and 1 or 0)
-rawset(_G, "sonk18", hasEmblem(18) and 1 or 0)
-rawset(_G, "sonk19", hasEmblem(19) and 1 or 0)
+//initializes the stuff
+for i = 1, EMBLEM_COUNT do
+	rawset(_G, "sonk" .. i, hasEmblem(i) and 1 or 0)
+end
 
-addHook("TouchSpecial", function(cusemb, p)
-    if not (p and p.player and p.valid and p.health) then
+local MARKER_STATES = {
+	[1]  = S_SOMBADV02,
+	[2]  = S_SOMBADV03,
+	[3]  = S_SOMBADV04,
+	[4]  = S_SOMBADV05,
+	[5]  = S_SOMBADV06,
+	[6]  = S_SOMBADV07,
+	[7]  = S_SOMBADV08,
+	[8]  = S_SOMBADV09,
+	[9]  = S_SOMBADV10,
+	[10] = S_SOMBADV11,
+	[11] = S_SOMBADV12,
+	[12] = S_SOMBADV13,
+	[13] = S_SOMBADV14,
+	[14] = S_SOMBADV15,
+	[15] = S_SOMBADV16,
+	[16] = S_SOMBADV17,
+	[17] = S_SOMBADV18,
+	[18] = S_SOMBADV19,
+	[19] = S_SOMBADV20,
+	[20] = S_SOMBADV21,
+	[21] = S_SOMBADV22,
+	[22] = S_SOMBADV23,
+	[23] = S_SOMBADV24,
+	[24] = S_SOMBADV25,
+	[25] = S_SOMBADV26,
+	[26] = S_SOMBADV27,
+	[27] = S_SOMBADV28,
+	[28] = S_SOMBADV29,
+	[29] = S_SOMBADV30,
+	[30] = S_SOMBADV31,
+	[31] = S_SOMBADV32,
+	[32] = S_SOMBADV33,
+	[33] = S_SOMBADV34,
+	[34] = S_SOMBADV35,
+	[35] = S_SOMBADV36,
+	[36] = S_SOMBADV37,
+	[37] = S_SOMBADV38,
+	[38] = S_SOMBADV39,
+}
+
+local emblemMessages = {
+    [S_SOMBADV01] = "A tiny tree, very good decoration for a house!",
+    [S_SOMBADV02] = "Hey apple! I just got this emblem!",
+    [S_SOMBADV03] = "Some scraps, wonder if a Fennec Fox could like these...",
+    [S_SOMBADV04] = "A splat of purple goo, maybe it tastes like grapes?",
+    [S_SOMBADV05] = "And the lemonade stand? WHERE'S THE LEMONADE STAND!?!?!?",
+    [S_SOMBADV06] = "Water! Water? Huh... It's just water...",
+    [S_SOMBADV07] = "Some gems from this cave system, brought to you by Sonikino himself!",
+    [S_SOMBADV08] = "A mystical shard from a different realm, a Mystic Realm(TM)!",
+    [S_SOMBADV09] = "A cloud made of hopes and dreams, very fluffy and soft!",
+    [S_SOMBADV10] = "A smiley ball from an old computer, good thing it's just a ball and not alive! Right?..",
+    [S_SOMBADV11] = "A blazle cookie, with your favorite ingredient: LAVA!",
+    [S_SOMBADV12] = "Sword of the darkest vermilions in this volcano, does +1000 damage, bad thing you don't have hands...",
+    [S_SOMBADV13] = "A... JOB APPLICATION!?!?!? RUNNNNNN!!!!!!!",
+    [S_SOMBADV14] = "An electricity generator, it seems to have been ripped apart from a cable system of a ship...",
+    [S_SOMBADV15] = "Some leftover pizza from a pizza party from yesterday, it really was a pizza time that day...",
+    [S_SOMBADV16] = "A broken lever from this airship, the person who broke it must have been very stressed...",
+    [S_SOMBADV17] = "You got the egg. It's not too important, but not too un-important...",
+    [S_SOMBADV18] = "A key that opens a very secret room! The catch is that the room doesn't exist anymore!",
+    [S_SOMBADV19] = "A crown for your very good actions! Enjoy it as much as you want!",
+    [S_SOMBADV20] = "EMBLEM 20",
+    [S_SOMBADV21] = "EMBLEM 21",
+    [S_SOMBADV22] = "EMBLEM 22",
+    [S_SOMBADV23] = "EMBLEM 23",
+    [S_SOMBADV24] = "EMBLEM 24",
+    [S_SOMBADV25] = "EMBLEM 25",
+    [S_SOMBADV26] = "EMBLEM 26",
+    [S_SOMBADV27] = "EMBLEM 27",
+    [S_SOMBADV28] = "EMBLEM 28",
+    [S_SOMBADV29] = "EMBLEM 29",
+    [S_SOMBADV30] = "EMBLEM 30",
+    [S_SOMBADV31] = "EMBLEM 31",
+    [S_SOMBADV32] = "EMBLEM 32",
+    [S_SOMBADV33] = "EMBLEM 33",
+    [S_SOMBADV34] = "EMBLEM 34",
+    [S_SOMBADV35] = "EMBLEM 35",
+    [S_SOMBADV36] = "EMBLEM 36",
+    [S_SOMBADV37] = "EMBLEM 37",
+    [S_SOMBADV38] = "EMBLEM 38",
+    [S_SOMBADV39] = "EMBLEM 39",
+}
+
+addHook("TouchSpecial", function(special, p, player)
+    if not (p and p.valid and p.player and p.player.valid and p.health) then
         return
     end
 
-    local state = cusemb and cusemb.state
+    if not (special and special.valid) then
+        return
+    end
 
-    if state == S_SOMBADV01 and not hasEmblem(1) then
-        setEmblem(1, true)
-        CONS_Printf(p.player, "\x88"+"A tiny tree, very good decoration for a house!\x80")
-    elseif state == S_SOMBADV02 and not hasEmblem(2) then
-        setEmblem(2, true)
-        CONS_Printf(p.player, "\x88"+"Hey apple! I just got this emblem!\x80")
-    elseif state == S_SOMBADV03 and not hasEmblem(3) then
-        setEmblem(3, true)
-        CONS_Printf(p.player, "\x88"+"Some scraps, wonder if a Fennec Fox could like these...\x80")
-    elseif state == S_SOMBADV04 and not hasEmblem(4) then
-        setEmblem(4, true)
-        CONS_Printf(p.player, "\x88"+"A splat of purple goo, maybe it tastes like grapes?\x80")
-    elseif state == S_SOMBADV05 and not hasEmblem(5) then
-        setEmblem(5, true)
-        CONS_Printf(p.player, "\x88"+"And the lemonade stand? WHERE'S THE LEMONADE STAND!?!?!?\x80")
-    elseif state == S_SOMBADV06 and not hasEmblem(6) then
-        setEmblem(6, true)
-        CONS_Printf(p.player, "\x88"+"Water! Water? Huh... It's just water...\x80")
-    elseif state == S_SOMBADV07 and not hasEmblem(7) then
-        setEmblem(7, true)
-        CONS_Printf(p.player, "\x88"+"Some gems from this cave system, brought to you by Sonikino himself!\x80")
-    elseif state == S_SOMBADV08 and not hasEmblem(8) then
-        setEmblem(8, true)
-        CONS_Printf(p.player, "\x88"+"A mystical shard from a different realm, a mystic realm!\x80")
-    elseif state == S_SOMBADV09 and not hasEmblem(9) then
-        setEmblem(9, true)
-        CONS_Printf(p.player, "\x88"+"A cloud made of hopes and dreams, very fluffy and soft!\x80")
-    elseif state == S_SOMBADV10 and not hasEmblem(10) then
-        setEmblem(10, true)
-        CONS_Printf(p.player, "\x88"+"A smiley ball from an old computer, good thing it's just a ball and not alive! Right?..\x80")
-	elseif state == S_SOMBADV11 and not hasEmblem(11) then
-        setEmblem(11, true)
-        CONS_Printf(p.player, "\x88"+"A blazle cookie, with your favorite ingredient: LAVA!\x80")
-	elseif state == S_SOMBADV12 and not hasEmblem(12) then
-        setEmblem(12, true)
-        CONS_Printf(p.player, "\x88"+"Sword of the darkest vermilions in this volcano, does +1000 damage, bad thing you don't have hands...\x80")
-	elseif state == S_SOMBADV13 and not hasEmblem(13) then
-        setEmblem(13, true)
-        CONS_Printf(p.player, "\x88"+"A... JOB APPLICATION!?!?!? RUNNNNNN!!!!!!!\x80")
-	elseif state == S_SOMBADV14 and not hasEmblem(14) then
-        setEmblem(14, true)
-        CONS_Printf(p.player, "\x88"+"An electricity generator, it seems to have been ripped apart from a cable system of a ship...\x80")
-	elseif state == S_SOMBADV15 and not hasEmblem(15) then
-        setEmblem(15, true)
-        CONS_Printf(p.player, "\x88"+"Some leftover pizza from a pizza party from yesterday, it really was a pizza time that day...\x80")
-	elseif state == S_SOMBADV16 and not hasEmblem(16) then
-        setEmblem(16, true)
-        CONS_Printf(p.player, "\x88"+"A broken lever from this airship, the person who broke it must have been very stressed...\x80")
-	elseif state == S_SOMBADV17 and not hasEmblem(17) then
-        setEmblem(17, true)
-        CONS_Printf(p.player, "\x88"+"You got the egg. It's not too important, but not too un-important...\x80")
-	elseif state == S_SOMBADV18 and not hasEmblem(18) then
-        setEmblem(18, true)
-        CONS_Printf(p.player, "\x88"+"A key that opens a very secret room! The catch is that the room doesn't exist anymore!\x80")
-	elseif state == S_SOMBADV19 and not hasEmblem(19) then
-        setEmblem(19, true)
-        CONS_Printf(p.player, "\x88"+"A crown for your very good actions! Enjoy it as much as you want!\x80")
-	
+    local message = emblemMessages[special.state]
+    if not message then
+        return
+    end
+
+    local emblem = special.state - S_SOMBADV01 + 1
+
+    if not hasEmblem(emblem) then
+        setEmblem(emblem, true)
+        CONS_Printf(p.player, "\x88" .. message .. "\x80")
     end
 end, MT_CUSEMB)
 
-//this is extracted from the sonikino handler.
 addHook("MapThingSpawn", function(mo, mt)
-    if not (mo and mo.valid and mt and mt.args) then
-//for safety reasons...
-        mo.state = S_SONKIDLE1
-        return
-    end
-//converts the first argument to text!
-    local arg0 = tostring(mt.args[0])
+	//for safety reasons...
+	if not (mo and mo.valid and mt and mt.args) then
+		if mo and mo.valid then
+			P_RemoveMobj(mo)
+		end
+		return
+	end
 
-    if arg0 == "1" then
-        mo.state = S_SOMBADV02
-    elseif arg0 == "2" then
-        mo.state = S_SOMBADV03
-    elseif arg0 == "3" then
-        mo.state = S_SOMBADV04
-	elseif arg0 == "4" then
-        mo.state = S_SOMBADV05
-	elseif arg0 == "5" then
-        mo.state = S_SOMBADV06
-	elseif arg0 == "6" then
-        mo.state = S_SOMBADV07
-	elseif arg0 == "7" then
-        mo.state = S_SOMBADV08
-	elseif arg0 == "8" then
-        mo.state = S_SOMBADV09
-	elseif arg0 == "9" then
-        mo.state = S_SOMBADV10
-	elseif arg0 == "10" then
-        mo.state = S_SOMBADV11
-	elseif arg0 == "11" then
-        mo.state = S_SOMBADV12
-	elseif arg0 == "12" then
-        mo.state = S_SOMBADV13
-	elseif arg0 == "13" then
-        mo.state = S_SOMBADV14
-	elseif arg0 == "14" then
-        mo.state = S_SOMBADV15
-	elseif arg0 == "15" then
-        mo.state = S_SOMBADV16
-	elseif arg0 == "16" then
-        mo.state = S_SOMBADV17
-	elseif arg0 == "17" then
-        mo.state = S_SOMBADV18
-	elseif arg0 == "18" then
-        mo.state = S_SOMBADV19
-    else
-        mo.state = S_SOMBADV01
-    end
+	local arg0 = mt.args[0]
 
-//if you have the emblem then it dissapears
-    if hasEmblem(1) and mo.state == S_SOMBADV01 then
-        mo.state = S_NULL
-    elseif hasEmblem(2) or not hasEmblem(1) and mo.state == S_SOMBADV02 then
-        mo.state = S_NULL
-    elseif hasEmblem(3) or not hasEmblem(1) and mo.state == S_SOMBADV03 then
-        mo.state = S_NULL
-    elseif hasEmblem(4) or not hasEmblem(1) and mo.state == S_SOMBADV04 then
-        mo.state = S_NULL
-	elseif hasEmblem(5) or not hasEmblem(1) and mo.state == S_SOMBADV05 then
-        mo.state = S_NULL
-	elseif hasEmblem(6) or not hasEmblem(1) and mo.state == S_SOMBADV06 then
-        mo.state = S_NULL
-	elseif hasEmblem(7) or not hasEmblem(1) and mo.state == S_SOMBADV07 then
-        mo.state = S_NULL
-	elseif hasEmblem(8) or not hasEmblem(1) and mo.state == S_SOMBADV08 then
-        mo.state = S_NULL
-    elseif hasEmblem(9) or not hasEmblem(1) and mo.state == S_SOMBADV09 then
-        mo.state = S_NULL
-	elseif hasEmblem(10) or not hasEmblem(1) and mo.state == S_SOMBADV10 then
-        mo.state = S_NULL
-	elseif hasEmblem(11) or not hasEmblem(1) and mo.state == S_SOMBADV11 then
-        mo.state = S_NULL
-	elseif hasEmblem(12) or not hasEmblem(1) and mo.state == S_SOMBADV12 then
-        mo.state = S_NULL
-	elseif hasEmblem(13) or not hasEmblem(1) and mo.state == S_SOMBADV13 then
-        mo.state = S_NULL
-	elseif hasEmblem(14) or not hasEmblem(1) and mo.state == S_SOMBADV14 then
-        mo.state = S_NULL
-	elseif hasEmblem(15) or not hasEmblem(1) and mo.state == S_SOMBADV15 then
-        mo.state = S_NULL
-	elseif hasEmblem(16) or not hasEmblem(1) and mo.state == S_SOMBADV16 then
-        mo.state = S_NULL
-	elseif hasEmblem(17) or not hasEmblem(1) and mo.state == S_SOMBADV17 then
-        mo.state = S_NULL
-	elseif hasEmblem(18) or not hasEmblem(1) and mo.state == S_SOMBADV18 then
-        mo.state = S_NULL
-	elseif hasEmblem(19) or not hasEmblem(1) and mo.state == S_SOMBADV19 then
-        mo.state = S_NULL
-    end
+	//arg0 1 = emblem 2, arg0 2 = emblem 3, etc.
+	//arg0 0, invalid values, and anything above 38 use emblem 1's marker
+	local markerState = MARKER_STATES[arg0] or S_SOMBADV01
+
+	local shouldRemove
+
+	if markerState == S_SOMBADV01 then
+		//Emblem 1's marker disappears once emblem 1 is collected
+		shouldRemove = hasEmblem(1)
+	else
+		//Emblems 2-39 require emblem 1 first.
+		//Each marker disappears once its own matching emblem is collected.
+		local emblemIndex = arg0 + 1
+
+		shouldRemove = hasEmblem(emblemIndex) or not hasEmblem(1)
+	end
+
+	if shouldRemove then
+		P_RemoveMobj(mo)
+	else
+		mo.state = markerState
+	end
 end, MT_CUSEMB)
 
 //synchronizes the emblems when loading a map!
 addHook("MapLoad", function()
-    rawset(_G, "sonk1", hasEmblem(1) and 1 or 0)
-    rawset(_G, "sonk2", hasEmblem(2) and 1 or 0)
-    rawset(_G, "sonk3", hasEmblem(3) and 1 or 0)
-	rawset(_G, "sonk4", hasEmblem(4) and 1 or 0)
-	rawset(_G, "sonk5", hasEmblem(5) and 1 or 0)
-	rawset(_G, "sonk6", hasEmblem(6) and 1 or 0)
-	rawset(_G, "sonk7", hasEmblem(7) and 1 or 0)
-	rawset(_G, "sonk8", hasEmblem(8) and 1 or 0)
-	rawset(_G, "sonk9", hasEmblem(9) and 1 or 0)
-	rawset(_G, "sonk10", hasEmblem(10) and 1 or 0)
-	rawset(_G, "sonk11", hasEmblem(11) and 1 or 0)
-	rawset(_G, "sonk12", hasEmblem(12) and 1 or 0)
-	rawset(_G, "sonk13", hasEmblem(13) and 1 or 0)
-	rawset(_G, "sonk14", hasEmblem(14) and 1 or 0)
-	rawset(_G, "sonk15", hasEmblem(15) and 1 or 0)
-	rawset(_G, "sonk16", hasEmblem(16) and 1 or 0)
-	rawset(_G, "sonk17", hasEmblem(17) and 1 or 0)
-	rawset(_G, "sonk18", hasEmblem(18) and 1 or 0)
-	rawset(_G, "sonk19", hasEmblem(19) and 1 or 0)
+	for i = 1, EMBLEM_COUNT do
+		rawset(_G, "sonk" .. i, hasEmblem(i) and 1 or 0)
+	end
 end)
 
 //syncs emblem flags if you are in multiplayer
 addHook("NetVars", function(net)
-//Packs the stuff into a small integer (bits 0–2)
-    local packed = 0
-    if hasEmblem(1) then packed = packed | (1 << 0) end
-    if hasEmblem(2) then packed = packed | (1 << 1) end
-    if hasEmblem(3) then packed = packed | (1 << 2) end
-	if hasEmblem(4) then packed = packed | (1 << 3) end
-    if hasEmblem(5) then packed = packed | (1 << 4) end
-    if hasEmblem(6) then packed = packed | (1 << 5) end
-	if hasEmblem(7) then packed = packed | (1 << 6) end
-    if hasEmblem(8) then packed = packed | (1 << 7) end
-    if hasEmblem(9) then packed = packed | (1 << 8) end
-	if hasEmblem(10) then packed = packed | (1 << 9) end
-	if hasEmblem(11) then packed = packed | (1 << 10) end
-	if hasEmblem(12) then packed = packed | (1 << 11) end
-	if hasEmblem(13) then packed = packed | (1 << 12) end
-	if hasEmblem(14) then packed = packed | (1 << 13) end
-	if hasEmblem(15) then packed = packed | (1 << 14) end
-	if hasEmblem(16) then packed = packed | (1 << 15) end
-	if hasEmblem(17) then packed = packed | (1 << 16) end
-	if hasEmblem(18) then packed = packed | (1 << 17) end
-	if hasEmblem(19) then packed = packed | (1 << 18) end
+    //Emblems 1-32 use bits 0-31 of bank slot 1
+    local packedLow = 0
 
-    local newPacked = net(packed)
-
-    setEmblem(1, (newPacked & (1 << 0)) ~= 0)
-    setEmblem(2, (newPacked & (1 << 1)) ~= 0)
-    setEmblem(3, (newPacked & (1 << 2)) ~= 0)
-	setEmblem(4, (newPacked & (1 << 3)) ~= 0)
-    setEmblem(5, (newPacked & (1 << 4)) ~= 0)
-    setEmblem(6, (newPacked & (1 << 5)) ~= 0)
-	setEmblem(7, (newPacked & (1 << 6)) ~= 0)
-    setEmblem(8, (newPacked & (1 << 7)) ~= 0)
-    setEmblem(9, (newPacked & (1 << 8)) ~= 0)
-	setEmblem(10, (newPacked & (1 << 9)) ~= 0)
-	setEmblem(11, (newPacked & (1 << 10)) ~= 0)
-	setEmblem(12, (newPacked & (1 << 11)) ~= 0)
-	setEmblem(13, (newPacked & (1 << 12)) ~= 0)
-	setEmblem(14, (newPacked & (1 << 13)) ~= 0)
-	setEmblem(15, (newPacked & (1 << 14)) ~= 0)
-	setEmblem(16, (newPacked & (1 << 15)) ~= 0)
-	setEmblem(17, (newPacked & (1 << 16)) ~= 0)
-	setEmblem(18, (newPacked & (1 << 17)) ~= 0)
-	setEmblem(19, (newPacked & (1 << 18)) ~= 0)
-end)
-
-//Draws a sprite in the section where the emeralds are (score thing)
-//This one is for no friends :(
-local function Display(v)
-    if not netgame then
-        if sonk1 == 1 then
-		    local embmenu = v.cachePatch("EMBMENU")
-            v.draw(234, 45, embmenu)
-            local sonblem1 = v.getSpritePatch(SPR_SOTN, A)
-            v.draw(240, 64, sonblem1)
-        end
-        if sonk2 == 1 then
-            local sonblem2 = v.getSpritePatch(SPR_SOTN, B)
-            v.draw(250, 64, sonblem2)
-        end
-        if sonk3 == 1 then
-            local sonblem3 = v.getSpritePatch(SPR_SOTN, C)
-            v.draw(260, 64, sonblem3)
-        end
-		if sonk4 == 1 then
-            local sonblem4 = v.getSpritePatch(SPR_SOTN, D)
-            v.draw(270, 64, sonblem4)
-        end
-		if sonk5 == 1 then
-            local sonblem5 = v.getSpritePatch(SPR_SOTN, E)
-            v.draw(280, 64, sonblem5)
-        end
-		if sonk6 == 1 then
-            local sonblem6 = v.getSpritePatch(SPR_SOTN, F)
-            v.draw(290, 64, sonblem6)
-        end
-		if sonk7 == 1 then
-            local sonblem7 = v.getSpritePatch(SPR_SOTN, G)
-            v.draw(300, 64, sonblem7)
-        end
-		if sonk8 == 1 then
-            local sonblem8 = v.getSpritePatch(SPR_SOTN, H)
-            v.draw(310, 64, sonblem8)
-        end
-		if sonk9 == 1 then
-            local sonblem9 = v.getSpritePatch(SPR_SOTN, I)
-            v.draw(320, 64, sonblem9)
-        end
-		if sonk10 == 1 then
-            local sonblem10 = v.getSpritePatch(SPR_SOTN, J)
-            v.draw(330, 64, sonblem10)
-        end
-		if sonk11 == 1 then
-            local sonblem11 = v.getSpritePatch(SPR_SOTN, K)
-            v.draw(340, 64, sonblem11)
-        end
-		if sonk12 == 1 then
-            local sonblem12 = v.getSpritePatch(SPR_SOTN, L)
-            v.draw(350, 64, sonblem12)
-        end
-		if sonk13 == 1 then
-            local sonblem13 = v.getSpritePatch(SPR_SOTN, M)
-            v.draw(240, 74, sonblem13)
-        end
-		if sonk14 == 1 then
-            local sonblem14 = v.getSpritePatch(SPR_SOTN, N)
-            v.draw(250, 74, sonblem14)
-        end
-		if sonk15 == 1 then
-            local sonblem15 = v.getSpritePatch(SPR_SOTN, O)
-            v.draw(260, 74, sonblem15)
-        end
-		if sonk16 == 1 then
-            local sonblem16 = v.getSpritePatch(SPR_SOTN, P)
-            v.draw(270, 74, sonblem16)
-        end
-		if sonk17 == 1 then
-            local sonblem17 = v.getSpritePatch(SPR_SOTN, Q)
-            v.draw(280, 74, sonblem17)
-        end
-		if sonk18 == 1 then
-            local sonblem18 = v.getSpritePatch(SPR_SOTN, R)
-            v.draw(290, 74, sonblem18)
-        end
-		if sonk19 == 1 then
-            local sonblem19 = v.getSpritePatch(SPR_SOTN, S)
-            v.draw(300, 74, sonblem19)
-        end
-    else
-	//This one is for friends :)
-        if sonk1 == 1 then
-            local tonblem1 = v.getSpritePatch(SPR_SOTN, A)
-            v.draw(20, -20, tonblem1)
-        end
-        if sonk2 == 1 then
-            local tonblem2 = v.getSpritePatch(SPR_SOTN, B)
-            v.draw(30, -20, tonblem2)
-        end
-        if sonk3 == 1 then
-            local tonblem3 = v.getSpritePatch(SPR_SOTN, C)
-            v.draw(40, -20, tonblem3)
-        end
-		if sonk4 == 1 then
-            local tonblem4 = v.getSpritePatch(SPR_SOTN, D)
-            v.draw(50, -20, tonblem4)
-        end
-		if sonk5 == 1 then
-            local tonblem5 = v.getSpritePatch(SPR_SOTN, E)
-            v.draw(60, -20, tonblem5)
-        end
-		if sonk6 == 1 then
-            local tonblem6 = v.getSpritePatch(SPR_SOTN, F)
-            v.draw(70, -20, tonblem6)
-        end
-		if sonk7 == 1 then
-            local tonblem7 = v.getSpritePatch(SPR_SOTN, G)
-            v.draw(80, -20, tonblem7)
-        end
-		if sonk8 == 1 then
-            local tonblem8 = v.getSpritePatch(SPR_SOTN, H)
-            v.draw(90, -20, tonblem8)
-        end
-		if sonk9 == 1 then
-            local tonblem9 = v.getSpritePatch(SPR_SOTN, I)
-            v.draw(100, -20, tonblem9)
-        end
-		if sonk10 == 1 then
-            local tonblem10 = v.getSpritePatch(SPR_SOTN, J)
-            v.draw(110, -20, tonblem10)
-        end
-        if sonk11 == 1 then
-            local tonblem11 = v.getSpritePatch(SPR_SOTN, K)
-            v.draw(20, -10, tonblem11)
-        end
-        if sonk12 == 1 then
-            local tonblem12 = v.getSpritePatch(SPR_SOTN, L)
-            v.draw(30, -10, tonblem12)
-        end
-        if sonk13 == 1 then
-            local tonblem13 = v.getSpritePatch(SPR_SOTN, M)
-            v.draw(40, -10, tonblem13)
-        end
-        if sonk14 == 1 then
-            local tonblem14 = v.getSpritePatch(SPR_SOTN, N)
-            v.draw(50, -10, tonblem14)
-        end
-        if sonk15 == 1 then
-            local tonblem15 = v.getSpritePatch(SPR_SOTN, O)
-            v.draw(60, -10, tonblem15)
-        end
-        if sonk16 == 1 then
-            local tonblem16 = v.getSpritePatch(SPR_SOTN, P)
-            v.draw(70, -10, tonblem16)
-        end
-        if sonk17 == 1 then
-            local tonblem17 = v.getSpritePatch(SPR_SOTN, Q)
-            v.draw(80, -10, tonblem17)
-        end
-        if sonk18 == 1 then
-            local tonblem18 = v.getSpritePatch(SPR_SOTN, R)
-            v.draw(90, -10, tonblem18)
-        end
-        if sonk19 == 1 then
-            local tonblem19 = v.getSpritePatch(SPR_SOTN, S)
-            v.draw(100, -10, tonblem19)
+    for i = 1, 32 do
+        if hasEmblem(i) then
+            packedLow = packedLow | (1 << (i - 1))
         end
     end
-end
 
-hud.add(Display, "scores")
+    //Emblems 33-39 use bits 0-6 of bank slot 2
+    local packedHigh = 0
+
+    for i = 33, EMBLEM_COUNT do
+        if hasEmblem(i) then
+            packedHigh = packedHigh | (1 << (i - 33))
+        end
+    end
+
+    packedLow = net(packedLow)
+    packedHigh = net(packedHigh)
+
+    for i = 1, 32 do
+        setEmblem(i, (packedLow & (1 << (i - 1))) ~= 0)
+    end
+
+    for i = 33, EMBLEM_COUNT do
+        setEmblem(i, (packedHigh & (1 << (i - 33))) ~= 0)
+    end
+end)
 
 COM_AddCommand("dr_starthunt", function(player, arg)
     setEmblem(1, true)
@@ -656,6 +573,26 @@ COM_AddCommand("dr_resetemblems", function(player, arg)
 	setEmblem(17, false)
 	setEmblem(18, false)
 	setEmblem(19, false)
+    setEmblem(20, false)
+    setEmblem(21, false)
+    setEmblem(22, false)
+    setEmblem(23, false)
+    setEmblem(24, false)
+    setEmblem(25, false)
+    setEmblem(26, false)
+    setEmblem(27, false)
+    setEmblem(28, false)
+    setEmblem(29, false)
+    setEmblem(30, false)
+    setEmblem(31, false)
+    setEmblem(32, false)
+    setEmblem(33, false)
+    setEmblem(34, false)
+    setEmblem(35, false)
+    setEmblem(36, false)
+    setEmblem(37, false)
+    setEmblem(38, false)
+    setEmblem(39, false)
 	S_StartSound(player.mo, sfx_adderr)
     CONS_Printf(player, "Removed all Sonikino emblems.")
     return
@@ -681,69 +618,335 @@ COM_AddCommand("dr_allemblems", function(player, arg)
 	setEmblem(17, true)
 	setEmblem(18, true)
 	setEmblem(19, true)
+    setEmblem(20, true)
+    setEmblem(21, true)
+    setEmblem(22, true)
+    setEmblem(23, true)
+    setEmblem(24, true)
+    setEmblem(25, true)
+    setEmblem(26, true)
+    setEmblem(27, true)
+    setEmblem(28, true)
+    setEmblem(29, true)
+    setEmblem(30, true)
+    setEmblem(31, true)
+    setEmblem(32, true)
+    setEmblem(33, true)
+    setEmblem(34, true)
+    setEmblem(35, true)
+    setEmblem(36, true)
+    setEmblem(37, true)
+    setEmblem(38, true)
+    setEmblem(39, true)
 	S_StartSound(player.mo, sfx_cusemb)
     CONS_Printf(player, "Obtained all Sonikino emblems!")
     return
 end, COM_ADMIN)
 
+local SONIKINO_STATES = {
+	[1]  = S_SONKSFZ21,
+	[2]  = S_SONKFHZ11,
+	[3]  = S_SONKFHZ21,
+	[4]  = S_SONKDCZ11,
+	[5]  = S_SONKDCZ21,
+	[6]  = S_SONKTTZ11,
+	[7]  = S_SONKTTZ21,
+	[8]  = S_SONKCCFZ11,
+	[9]  = S_SONKCCFZ21,
+	[10] = S_SONKBVZ11,
+	[11] = S_SONKBVZ21,
+	[12] = S_SONKFSZ11,
+	[13] = S_SONKFSZ21,
+	[14] = S_SONKODZ11,
+	[15] = S_SONKODZ21,
+	[16] = S_SONKFGZ11,
+	[17] = S_SONKFGZ21,
+	[18] = S_SONKFGZ41,
+	[19] = S_SONKHPZ11,
+	[20] = S_SONKHPZ21,
+	[21] = S_SONKWATZ11,
+	[22] = S_SONKWATZ21,
+	[23] = S_SONKLHZ11,
+	[24] = S_SONKLHZ21,
+	[25] = S_SONKLAZ11,
+	[26] = S_SONKLAZ21,
+	[27] = S_SONKKCZ11,
+	[28] = S_SONKKCZ21,
+	[29] = S_SONKSNZ11,
+	[30] = S_SONKSNZ21,
+	[31] = S_SONKFYZ11,
+	[32] = S_SONKFYZ21,
+	[33] = S_SONKDVZ11,
+	[34] = S_SONKDVZ21,
+	[35] = S_SONKJWZ11,
+	[36] = S_SONKJWZ21,
+	[37] = S_SONKAHZ11,
+	[38] = S_SONKAHZ21,
+}
+
 addHook("MapThingSpawn", function(mo, mt)
-    if not (mo and mo.valid and mt and mt.args) then
-//for safety reasons idk.
-        mo.state = S_SONKIDLE1
+	if not (mo and mo.valid and mt and mt.args) then
+		return
+	end
+
+	local arg0 = mt.args[0]
+
+	mo.state = SONIKINO_STATES[arg0] or S_SONKIDLE1
+end, MT_SONIKINO)
+
+addHook("MapThingSpawn", function(mo, mt)
+    if mo.valid and (mo.state == S_SONKSFZ21 or
+    mo.state == S_SONKFHZ11 or mo.state == S_SONKFHZ21 or
+    mo.state == S_SONKDCZ11 or mo.state == S_SONKDCZ21 or
+    mo.state == S_SONKTTZ11 or mo.state == S_SONKTTZ21 or
+    mo.state == S_SONKCCFZ11 or mo.state == S_SONKCCFZ21 or
+    mo.state == S_SONKBVZ11 or mo.state == S_SONKBVZ21 or
+    mo.state == S_SONKFSZ11 or mo.state == S_SONKFSZ21 or
+    mo.state == S_SONKODZ11 or mo.state == S_SONKODZ21 or
+    mo.state == S_SONKFGZ11 or mo.state == S_SONKFGZ21 or mo.state == S_SONKFGZ41 or
+    mo.state == S_SONKHPZ11 or mo.state == S_SONKHPZ21 or
+    mo.state == S_SONKWATZ11 or mo.state == S_SONKWATZ21 or
+    mo.state == S_SONKLHZ11 or mo.state == S_SONKLHZ21 or
+    mo.state == S_SONKLAZ11 or mo.state == S_SONKLAZ21 or
+    mo.state == S_SONKKCZ11 or mo.state == S_SONKKCZ21 or
+    mo.state == S_SONKSNZ11 or mo.state == S_SONKSNZ21 or
+    mo.state == S_SONKFYZ11 or mo.state == S_SONKFYZ21 or
+    mo.state == S_SONKDVZ11 or mo.state == S_SONKDVZ21 or
+    mo.state == S_SONKJWZ11 or mo.state == S_SONKJWZ21 or
+    mo.state == S_SONKAHZ11 or mo.state == S_SONKAHZ21) then
+        if not hasEmblem(1) /*or netgame*/ then
+            P_RemoveMobj(mo)
+        end
+    end
+end, MT_SONIKINO)
+
+//Draws a sprite in the section where the emeralds are (score thing)
+
+//Sprite frame for each emblem.
+//Emblems 1-19 use your existing sprite frames.
+//Fill in emblems 20-39 with the correct SPR_SOTN frame letters.
+local EMBLEM_FRAMES = {
+    [2]  = B,
+    [3]  = C,
+    [4]  = D,
+    [5]  = E,
+    [6]  = F,
+    [7]  = G,
+    [8]  = H,
+    [9]  = I,
+    [10] = J,
+    [11] = K,
+    [12] = L,
+    [13] = M,
+    [14] = N,
+    [15] = O,
+    [16] = P,
+    [17] = Q,
+    [18] = R,
+    [19] = S,
+    [20] = T,
+    [21] = U,
+    [22] = V,
+    [23] = W,
+    [24] = X,
+    [25] = Y,
+    [26] = Z,
+    [27] = 26,
+    [28] = 27,
+    [29] = 28,
+    [30] = 29,
+    [31] = 30,
+    [32] = 31,
+    [33] = 32,
+    [34] = 33,
+    [35] = 34,
+    [36] = 35,
+    [37] = 36,
+    [38] = 37,
+    [39] = 38,
+    //and so on for emblems 27-39.
+}
+
+//Singleplayer positions: emblem 1 gets the menu background too.
+local SINGLEPLAYER_POSITIONS = {
+    [2]  = {253, 62},
+    [3]  = {244, 71},
+    [4]  = {253, 71},
+    [5]  = {244, 80},
+    [6]  = {253, 80},
+    [7]  = {244, 89},
+    [8]  = {253, 89},
+    [9]  = {244, 98},
+    [10] = {253, 98},
+    [11] = {244, 107},
+    [12] = {253, 107},
+    [13] = {244, 116},
+    [14] = {253, 116},
+    [15] = {244, 125},
+    [16] = {253, 125},
+    [17] = {244, 134},
+    [18] = {253, 134},
+    [19] = {253, 143},
+    //other levels
+    [20] = {290, 62},
+    [21] = {299, 62},
+    [22] = {290, 71},
+    [23] = {299, 71},
+    [24] = {290, 80},
+    [25] = {299, 80},
+    [26] = {290, 89},
+    [27] = {299, 89},
+    [28] = {290, 98},
+    [29] = {299, 98},
+    [30] = {290, 107},
+    [31] = {299, 107},
+    [32] = {290, 116},
+    [33] = {299, 116},
+    [34] = {290, 125},
+    [35] = {299, 125},
+    [36] = {290, 134},
+    [37] = {299, 134},
+    [38] = {290, 143},
+    [39] = {299, 143},
+}
+
+//Multiplayer positions
+local MULTIPLAYER_POSITIONS = {
+    [2]  = {-43, -10},
+    [3]  = {-14, -10},
+    [4]  = {-5, -10},
+    [5]  = {24, -19},
+    [6]  = {33, -19},
+    [7]  = {24, -10},
+    [8]  = {33, -10},
+    [9]  = {62, -19},
+    [10] = {71, -19},
+    [11] = {62, -10},
+    [12] = {71, -10},//
+    [13] = {105, -19},
+    [14] = {114, -19},
+    [15] = {105, -10},
+    [16] = {114, -10},
+    [17] = {143, -19},
+    [18] = {152, -19},
+    [19] = {152, -10},
+    //other levels
+    [20] = {181, -19},
+    [21] = {190, -19},
+    [22] = {181, -10},
+    [23] = {190, -10},
+    [24] = {225, -19},
+    [25] = {234, -19},
+    [26] = {225, -10},
+    [27] = {234, -10},
+    [28] = {263, -19},
+    [29] = {272, -19},
+    [30] = {263, -10},
+    [31] = {272, -10},
+    [32] = {301, -19},
+    [33] = {310, -19},
+    [34] = {301, -10},
+    [35] = {310, -10},
+    [36] = {339, -19},
+    [37] = {348, -19},
+    [38] = {339, -10},
+    [39] = {348, -10},
+}
+
+local function Display(v)
+    local positions
+
+    if not netgame then
+        positions = SINGLEPLAYER_POSITIONS
+
+        //Draw the emblem menu and the first emblem if emblem 1 is collected
+        if hasEmblem(1) then
+            local embmenu = v.cachePatch("EMBMENU")
+            v.draw(234, 45, embmenu)
+
+            local sonblem1 = v.getSpritePatch(SPR_SOTN, A)
+            v.draw(244, 62, sonblem1)
+        end
+    else
+        positions = MULTIPLAYER_POSITIONS
+
+        //Draw the multiplayer emblem menu if emblem 1 is collected
+        if hasEmblem(1) then
+            local embmen2 = v.cachePatch("EMBMEN2")
+            v.draw(-62, -27, embmen2)
+
+            local tonblem1 = v.getSpritePatch(SPR_SOTN, A)
+            v.draw(-52, -10, tonblem1)
+        end
+    end
+
+    //Draw emblems 2-39 from the tables
+    for emblem = 2, EMBLEM_COUNT do
+        local frame = EMBLEM_FRAMES[emblem]
+        local position = positions[emblem]
+
+        //Skip emblems that do not yet have a sprite frame or HUD position.
+        if hasEmblem(emblem) and frame and position then
+            local emblemPatch = v.getSpritePatch(SPR_SOTN, frame)
+            v.draw(position[1], position[2], emblemPatch)
+        end
+    end
+end
+
+hud.add(Display, "scores")
+
+//Stores whether the all-emblems message has already been shown.
+//Uses bank slot 2, bit 7; emblems 33-39 use bits 0-6.
+local YOUSAWIT_SLOT = 2
+local YOUSAWIT_BIT = 7
+
+local function hasGotAllEmblems()
+    return (luabanks[YOUSAWIT_SLOT] & (1 << YOUSAWIT_BIT)) ~= 0
+end
+
+local function setGotAllEmblems(value)
+    local mask = 1 << YOUSAWIT_BIT
+
+    if value then
+        luabanks[YOUSAWIT_SLOT] = luabanks[YOUSAWIT_SLOT] | mask
+    else
+        luabanks[YOUSAWIT_SLOT] = luabanks[YOUSAWIT_SLOT] & ~mask
+    end
+
+    rawset(_G, "YouSawIt", value and 1 or 0)
+end
+
+rawset(_G, "YouSawIt", hasGotAllEmblems() and 1 or 0)
+
+addHook("PlayerThink", function(player)
+    if not (player and player.valid and player.mo and player.mo.valid) then
         return
     end
-//idk why this is needed but ok, the game hates me!
-    local arg0 = tostring(mt.args[0]) 
 
-    if arg0 == "1" then
-        mo.state = S_SONKSFZ21
-    elseif arg0 == "2" then
-        mo.state = S_SONKFHZ11
-	elseif arg0 == "3" then
-        mo.state = S_SONKFHZ21
-	elseif arg0 == "4" then
-        mo.state = S_SONKDCZ11
-	elseif arg0 == "5" then
-        mo.state = S_SONKDCZ21
-	elseif arg0 == "6" then
-        mo.state = S_SONKTTZ11
-	elseif arg0 == "7" then
-        mo.state = S_SONKTTZ21
-	elseif arg0 == "8" then
-        mo.state = S_SONKCCFZ11
-	elseif arg0 == "9" then
-        mo.state = S_SONKCCFZ21
-	elseif arg0 == "10" then
-        mo.state = S_SONKBVZ11
-	elseif arg0 == "11" then
-        mo.state = S_SONKBVZ21
-	elseif arg0 == "12" then
-        mo.state = S_SONKFSZ11
-	elseif arg0 == "13" then
-        mo.state = S_SONKFSZ21
-	elseif arg0 == "14" then
-        mo.state = S_SONKODZ11
-	elseif arg0 == "15" then
-        mo.state = S_SONKODZ21
-	elseif arg0 == "16" then
-        mo.state = S_SONKFGZ11
-	elseif arg0 == "17" then
-        mo.state = S_SONKFGZ21
-	elseif arg0 == "18" then
-        mo.state = S_SONKFGZ41
-    else
-//if not any of these then go to the normal one!
-        mo.state = S_SONKIDLE1
+    if player.spectator then
+        return
     end
-end, MT_SONIKINO)
 
-addHook("MapThingSpawn", function(mo, mt)
-    if (mo.state == S_SONKSFZ21 or mo.state == S_SONKFHZ11 or mo.state == S_SONKFHZ21 or
-        mo.state == S_SONKDCZ11 or mo.state == S_SONKDCZ21 or mo.state == S_SONKTTZ11 or
-        mo.state == S_SONKTTZ21 or mo.state == S_SONKCCFZ11 or mo.state == S_SONKCCFZ21 or
-        mo.state == S_SONKBVZ11 or mo.state == S_SONKBVZ21 or mo.state == S_SONKFSZ11 or
-        mo.state == S_SONKFSZ21 or mo.state == S_SONKODZ11 or mo.state == S_SONKODZ21 or
-        mo.state == S_SONKFGZ11 or mo.state == S_SONKFGZ21 or mo.state == S_SONKFGZ41) and not hasEmblem(1) or netgame then
-        mo.state = S_NULL
+    local hasAllEmblems = true
+    for i = 1, EMBLEM_COUNT do
+        if not hasEmblem(i) then
+            hasAllEmblems = false
+            break
+        end
     end
-end, MT_SONIKINO)
+
+    if not hasAllEmblems then
+        if hasGotAllEmblems() then
+            setGotAllEmblems(false)
+        end
+
+        return
+    end
+
+    if not hasGotAllEmblems() then
+        setGotAllEmblems(true)
+
+        S_StartSound(player.mo, sfx_cgot)
+        CONS_Printf(player, "Wow! You got all Sonikino Emblems! Go to Central Warp-Point Zone to find your reward!")
+    end
+end)

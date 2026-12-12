@@ -603,7 +603,7 @@ WideIcon = true
 
 Level 38
 Levelname = Angel's Heaven
-SubTitle = Heavenly Bodies
+SubTitle = [INSERT FUNNY TEXT HERE]
 Act = 0
 Keywords = AHZ1
 Music = AHZ1
@@ -1132,7 +1132,7 @@ NextLevel = 82
 TypeOfLevel = CTF
 SkyNum = 4
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 82
 Levelname = Forgotten Hardware
@@ -1144,7 +1144,7 @@ NextLevel = 83
 TypeOfLevel = CTF
 SkyNum = 6
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 83
 Levelname = Drenched Caverns
@@ -1156,7 +1156,7 @@ TypeOfLevel = CTF
 NextLevel = 84
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 84
 Levelname = Tubular Tunnels
@@ -1168,19 +1168,19 @@ TypeOfLevel = CTF
 NextLevel = 85
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 85
 Levelname = Cloudy Cliff-Face
 SubTitle = insert texty
 Act = 0
-Keywords = CCFZZCTF
+Keywords = CCFZCTF
 Music = CCFZ1
 TypeOfLevel = CTF
 NextLevel = 86
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 86
 Levelname = Blazing Vermilion
@@ -1192,7 +1192,7 @@ TypeOfLevel = CTF
 NextLevel = 87
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 87
 Levelname = Forsaken Square
@@ -1204,7 +1204,7 @@ TypeOfLevel = CTF
 NextLevel = 88
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 88
 Levelname = 'Osphere Doomship
@@ -1216,7 +1216,7 @@ TypeOfLevel = CTF
 NextLevel = 89
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 89
 Levelname = Frantic Geode
@@ -1228,7 +1228,7 @@ TypeOfLevel = CTF
 NextLevel = 90
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 90
 Levelname = Hidden Palace
@@ -1240,7 +1240,7 @@ TypeOfLevel = CTF
 NextLevel = 91
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 91
 Levelname = Ween-a-Trickery
@@ -1252,7 +1252,7 @@ TypeOfLevel = CTF
 NextLevel = 92
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 92
 Levelname = Last Holiday
@@ -1264,7 +1264,7 @@ TypeOfLevel = CTF
 NextLevel = 93
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 93
 Levelname = Lovely Air
@@ -1276,7 +1276,7 @@ TypeOfLevel = CTF
 NextLevel = 94
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 94
 Levelname = Knothole Coast
@@ -1288,7 +1288,7 @@ TypeOfLevel = CTF
 NextLevel = 95
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 95
 Levelname = Shattered Nightmares
@@ -1300,7 +1300,7 @@ TypeOfLevel = CTF
 NextLevel = 96
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 96
 Levelname = Fortress Yolk
@@ -1312,7 +1312,7 @@ TypeOfLevel = CTF
 NextLevel = 97
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 97
 Levelname = Deserted Valley
@@ -1324,7 +1324,7 @@ TypeOfLevel = CTF
 NextLevel = 98
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 98
 Levelname = Jungle Woods
@@ -1336,7 +1336,7 @@ TypeOfLevel = CTF
 NextLevel = 99
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level 99
 Levelname = Angel's Heaven
@@ -1348,7 +1348,7 @@ TypeOfLevel = CTF
 NextLevel = A8
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level A8
 Levelname = Passing Calendar
@@ -1360,7 +1360,7 @@ TypeOfLevel = CTF
 NextLevel = A9
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 Level A9
 Levelname = Alien's Crib
@@ -1372,7 +1372,7 @@ TypeOfLevel = CTF
 NextLevel = 81
 SkyNum = 1
 SaveGame = true
-SelectHeading = Capture The Flag Stages
+SelectHeading = CTF Stages
 
 #--SPECIAL STAGEES--
 Level B1

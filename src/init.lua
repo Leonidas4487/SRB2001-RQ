@@ -12,4 +12,12 @@ dofile("hyperform3.lua")
 dofile("hyperform4.lua")
 dofile("newpalletes.lua")
 dofile("sonk-and-emb.lua")
+dofile("anim-transfo.lua")
 dofile("paperemblems.lua")
+if CFTextBoxes then
+    error("A version of Clone Fighter's Text Boxes is already loaded. Aborting...", -1)
+    return
+end
+
+dofile("TextboxLibrary.lua")
+dofile("DialogsTexts.lua")

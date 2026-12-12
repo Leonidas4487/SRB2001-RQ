@@ -17,7 +17,7 @@ skincolors[SKINCOLOR_HYPERFORM2] = {
 
 local HyperflashColor1 = skincolors[SKINCOLOR_HYPERFORM1]
 local HyperflashColor2 = skincolors[SKINCOLOR_HYPERFORM2]
-local HyperflashDelay = 5 --change this to how many tics it takes to animate (3)
+local HyperflashDelay = 3 --change this to how many tics it takes to animate (3)
 local Hypercolorpos1 = 1
 local Hypercolorpos2 = 1
 local Hypercolors1 = {

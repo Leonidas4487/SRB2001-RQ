@@ -1,7 +1,7 @@
 /*Sir Thoksalot for "Hyper Sonic" (modified a little bit)
 (https://mb.srb2.org/addons/hyper-sonics-directional-dash.2774/)*/
 
---command to disable the white screenflash
+/*command to disable the white screenflash
 local screenflash = CV_RegisterVar({
     name = "screenflash",
     defaultvalue = "Off",
@@ -27,7 +27,55 @@ local hyperskincolor = CV_RegisterVar({
 	    Vanilla = 1,
 		Modern = 2},
 	defaultvalue = "Modern",
+	MIN = 1,
+	MAX = 2,
 })
+*/
+
+rawset(_G, "Hyper_screenFlash", 0)
+rawset(_G, "Hyper_colorizedGhost", 1)
+rawset(_G, "Hyper_hyperStars", 1)
+rawset(_G, "Hyper_hyperSkincolor", 2)
+
+COM_AddCommand("dr_hyperflash", function(player, arg)
+	if Hyper_screenFlash == 0 then
+		Hyper_screenFlash = 1
+		CONS_Printf(player, "Turned on screenflash for hyper transformation.")
+	elseif Hyper_screenFlash == 1 then
+		Hyper_screenFlash = 0
+		CONS_Printf(player, "Turned off screenflash for hyper transformation.")
+	end
+end)
+
+COM_AddCommand("dr_hyperghost", function(player, arg)
+	if Hyper_colorizedGhost == 0 then
+		Hyper_colorizedGhost = 1
+		CONS_Printf(player, "Turned on colorized ghosts for hyper transformation.")
+	elseif Hyper_colorizedGhost == 1 then
+		Hyper_colorizedGhost = 0
+		CONS_Printf(player, "Turned off colorized ghosts for hyper transformation.")
+	end
+end)
+
+COM_AddCommand("dr_hyperstars", function(player, arg)
+	if Hyper_hyperStars == 0 then
+		Hyper_hyperStars = 1
+		CONS_Printf(player, "Turned on hyper stars for hyper transformation.")
+	elseif Hyper_hyperStars == 1 then
+		Hyper_hyperStars = 0
+		CONS_Printf(player, "Turned off hyper stars for hyper transformation.")
+	end
+end)
+
+COM_AddCommand("dr_hypercolor", function(player, arg)
+	if Hyper_hyperSkincolor == 1 then
+		Hyper_hyperSkincolor = 2
+		CONS_Printf(player, "Changed hyper transformation colors to: Modern.")
+	elseif Hyper_hyperSkincolor == 2 then
+		Hyper_hyperSkincolor = 1
+		CONS_Printf(player, "Changed hyper transformation colors to: Vanilla.")
+	end
+end)
 
 --Hyper stars
 local function SpawnHyperStars(player)
@@ -43,16 +91,16 @@ end
 --the actual hyper form stuff
 addHook("PlayerThink",  function(player)
 	local pmo = player.mo
-	if not (pmo and pmo.valid) return end
-	if (player == nil) return end
+	if not (pmo and pmo.valid) then return end
+	if (player == nil) then return end
 
-	if player.hyper == nil
+	if player.hyper == nil then
 		local hyper = {
 		isunlocked = false,
 		transformed = false
 		}
 		player.hyperscript = true
-		if pmo
+		if pmo then
 			player.hyper = hyper
 		else
 			player.hyper = nil
@@ -60,27 +108,16 @@ addHook("PlayerThink",  function(player)
 	end
 
 	--if you're capable of going hyper
-	if /*(skins[pmo.skin].flags & SF_SUPER) and pmo.skin == "sonic" and*/ player.hyper.isunlocked == true
+	if /*(skins[pmo.skin].flags & SF_SUPER) and pmo.skin == "sonic" and*/ player.hyper.isunlocked == true then
 		--let's fucking go
-		if not player.powers[pw_super]
+		if not player.powers[pw_super] then
 		    player.hyper.transformed = false
 		else
 		    player.hyper.transformed = true
 		end
 		--If you're hyper...
-		if (player.hyper.transformed == true)
-		     if pmo.state == S_PLAY_SUPER_TRANS1
-	    		 if not S_SoundPlaying(player.mo, sfx_hypefx) then
-        			S_StartSound(player.mo, sfx_hypefx)
-					P_StartQuake(70*FRACUNIT, 13)
-					P_NukeEnemies(pmo, pmo, 1214*FRACUNIT)
-					P_NukeEnemies(pmo, pmo, 1758*FRACUNIT)
-					P_NukeEnemies(pmo, pmo, 1982*FRACUNIT)
-					P_NukeEnemies(pmo, pmo, 2461*FRACUNIT)
-					P_FlashPal(player, PAL_WHITE, 3)
-				end
-			end
-		    if hyperstars.value == 1
+		if (player.hyper.transformed == true) then
+		    if Hyper_hyperStars == 1 then
     		    SpawnHyperStars(player)
 			end
 			--Set the correct skincolor for Hyper stuff.
@@ -92,10 +129,10 @@ addHook("PlayerThink",  function(player)
 			pmo.color == SKINCOLOR_SUPERSKY1 or pmo.color == SKINCOLOR_SUPERSKY2 or pmo.color == SKINCOLOR_SUPERSKY3 or pmo.color == SKINCOLOR_SUPERSKY4 or pmo.color == SKINCOLOR_SUPERSKY5 or 
 			pmo.color == SKINCOLOR_SUPERPURPLE1 or pmo.color == SKINCOLOR_SUPERPURPLE2 or pmo.color == SKINCOLOR_SUPERPURPLE3 or pmo.color == SKINCOLOR_SUPERPURPLE4 or pmo.color == SKINCOLOR_SUPERPURPLE5 or 
 			pmo.color == SKINCOLOR_SUPERRUST1 or pmo.color == SKINCOLOR_SUPERRUST2 or pmo.color == SKINCOLOR_SUPERRUST3 or pmo.color == SKINCOLOR_SUPERRUST4 or pmo.color == SKINCOLOR_SUPERRUST5
-			or pmo.color == SKINCOLOR_SUPERTAN1 or SKINCOLOR_SUPERTAN2 or pmo.color == SKINCOLOR_SUPERTAN3 or pmo.color == SKINCOLOR_SUPERTAN4 or pmo.color == SKINCOLOR_SUPERTAN5 or p.scolor == "default")
-		    	if hyperskincolor.value == 1
+			or pmo.color == SKINCOLOR_SUPERTAN1 or SKINCOLOR_SUPERTAN2 or pmo.color == SKINCOLOR_SUPERTAN3 or pmo.color == SKINCOLOR_SUPERTAN4 or pmo.color == SKINCOLOR_SUPERTAN5 or p.scolor == "default") then
+		    	if Hyper_hyperSkincolor == 1 then
 		     	    pmo.color = (SKINCOLOR_SUPERSILVER1 + 5*((leveltime >> 1) % 7))
-		    	elseif hyperskincolor.value == 2
+		    	elseif Hyper_hyperSkincolor == 2 then
 		     	    pmo.color = SKINCOLOR_HYPERFORM1
 				end
 			end
@@ -106,18 +143,18 @@ addHook("PlayerThink",  function(player)
 			player.actionspd = skins[pmo.skin].actionspd * 6 / 4
 			player.thrustfactor = skins[pmo.skin].thrustfactor * 4 / 3
 			--afterimages
-			if (player.speed > 2*FRACUNIT or pmo.momz > 2*FRACUNIT or pmo.momz < -1*FRACUNIT)
+			if (player.speed > 2*FRACUNIT or pmo.momz > 2*FRACUNIT or pmo.momz < -1*FRACUNIT) then
 				local afterimage = P_SpawnGhostMobj(pmo)
 				afterimage.rollangle = pmo.rollangle
 				afterimage.fuse = 5
-				if colorizedghost.value == 1
+				if Hyper_colorizedGhost == 1 then
 	    			afterimage.colorized = true
 		    		afterimage.color = pmo.color
 				else
 				    afterimage.colorized = false
 				end
 			end
-		elseif (player.hyper.transformed == false or player.hyper.isunlocked == false or darkemerald < 1)
+		elseif (player.hyper.transformed == false or player.hyper.isunlocked == false or darkemerald < 1) then
 			/*if not (player.charflags & SF_NOSUPERJUMPBOOST)
 	    		player.jumpfactor = skins[pmo.skin].jumpfactor * 4 / 3
 			end*/
@@ -132,7 +169,7 @@ local vertical_dash_dist = 20*FRACUNIT
 
 --The quakes should only appear for the player creating them
 local function StartQuakes(player)
-	if (player == consoleplayer)
+	if (player == consoleplayer) then
          P_StartQuake(7*FRACUNIT, 4)
 	end
 end
@@ -146,15 +183,15 @@ local function Do3DHyperDash(player)
 	local dash_sideward = (player.cmd.sidemove) and not ((player.cmd.forwardmove) and (player.cmd.sidemove))  and not ((player.pflags & PF_USEDOWN) and not (pmo.state == S_PLAY_FLOAT or pmo.state == S_PLAY_FLOAT_RUN))
 	local dash_upward = P_GetPlayerControlDirection(player) == 0 and not ((player.pflags & PF_USEDOWN) and not (pmo.state == S_PLAY_FLOAT or pmo.state == S_PLAY_FLOAT_RUN))
 	local dash_downward = (player.pflags & PF_USEDOWN) and pmo.state != S_PLAY_FLOAT and pmo.state != S_PLAY_FLOAT_RUN
-    if dash_forward
+    if dash_forward then
     	P_InstaThrust(pmo, pmo.angle, player.actionspd)
-    elseif dash_diagonal
+    elseif dash_diagonal then
     	P_InstaThrust(pmo, player.drawangle, player.actionspd)
-	elseif dash_sideward
+	elseif dash_sideward then
     	P_InstaThrust(pmo, player.drawangle, player.actionspd)
-    elseif dash_upward
+    elseif dash_upward then
     	P_SetObjectMomZ(pmo, vertical_dash_dist, false)
-	elseif dash_downward
+	elseif dash_downward then
         P_SetObjectMomZ(pmo, -vertical_dash_dist, false)
 	end
 end
@@ -165,11 +202,11 @@ local function Do2DHyperDash(player)
     local dash_forward = (player.cmd.forwardmove)
 	local dash_upward = (player.cmd.forwardmove > 0) and not (player.cmd.forwardmove < 0)
 	local dash_downward = (player.cmd.forwardmove < 0) and not (player.cmd.forwardmove > 0)
-    if not dash_forward
+    if not dash_forward then
 		P_InstaThrust(pmo, pmo.angle, player.actionspd)
-	elseif dash_upward
+	elseif dash_upward then
         P_SetObjectMomZ(pmo, vertical_dash_dist, false)
-	elseif dash_downward
+	elseif dash_downward then
         P_SetObjectMomZ(pmo, -vertical_dash_dist, false)
 	end
 end
@@ -182,22 +219,22 @@ addHook("AbilitySpecial", function(player)
 	if (player.pflags & PF_THOKKED) then
     	return
 	end
-	
-	if (player.hyper.transformed == true) 
+
+	if (player.hyper.transformed == true) then
 	    P_SpawnThokMobj(player)
-        S_StartSound(pmo, sfx_s3kb6) 
+        S_StartSound(pmo, sfx_s3kb6)
         P_NukeEnemies(pmo, pmo, 1214*FRACUNIT)
---        StartQuakes(player)
+		--StartQuakes(player)
         player.pflags = $ | PF_THOKKED
-    	if screenflash.value == 1
+    	if Hyper_screenFlash == 1 then
         	P_FlashPal(player, PAL_WHITE, 3)
     	end
-    	if not (pmo.flags2 & MF2_TWOD)
+    	if not (pmo.flags2 & MF2_TWOD) then
     	    Do3DHyperDash(player) --3D Hyper Dash
 		else
 		    Do2DHyperDash(player) --2D Hyper Dash
 		end
 	elseif (player.hyper.transformed == false) then
 	    player.charability = skins[pmo.skin].ability
-	end 
+	end
 end)

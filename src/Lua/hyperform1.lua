@@ -1,4 +1,4 @@
-freeslot("MT_DARKEMER","S_DARKEMER1", "SPR_NDKE", 
+freeslot("MT_DARKEMER","S_DARKEMER1", "SPR_NDKE",
 "SPR_TDKE", "SFX_DARKEM", "SFX_HYPEFX")
 
 //The dark emerald object
@@ -123,7 +123,6 @@ local function Display(v)
      	end
 	end
 end
-	
 hud.add(Display, "scores")
 
 //moved from "hyperform4.lua" because the "setDarkEmerald" doesn't exist there.
@@ -150,16 +149,95 @@ addHook("MapThingSpawn", function(mo, mt)
     if not (mo and mo.valid) then
         return
     end
-	
+
     if darkemerald == 1 or hasDarkEmerald() and mo.state == S_DARKEMER1 then
         mo.state = S_NULL
     end
 end, MT_DARKEMER)
 
-addHook("TouchSpecial", function(token, p)
-    if p.valid and p.player and p.health and not p.bot then
-        if All7Emeralds(emeralds) then
-        p.player.rings = $ + 50
-        end
-    end
-end, MT_TOKEN)
+//Super Rewards or smth
+local function IsSuper(player)
+	return player
+		and player.valid
+		and player.mo
+		and player.mo.valid
+		and player.powers[pw_super] > 0
+end
+
+local function ChangeRings(player, amount)
+	if not player or not player.valid then
+		return
+	end
+
+	player.rings = max(0, player.rings + amount)
+end
+
+addHook("MobjDeath", function(target, source)
+	if not (target and target.valid) then
+		return
+	end
+
+	local player = source and source.player
+
+	if not player then
+		return
+	end
+
+	if not IsSuper(player) then
+		return
+	end
+
+	local t = target.type
+
+	if t == MT_EGGMAN_BOX
+    or t == MT_EGGMAN_GOLDBOX then
+		ChangeRings(player, -25)
+		print("\x85"+"-25 Rings!")
+        S_StartSound(player.mo, sfx_adderr)
+
+	elseif t == MT_1UP_BOX then
+		ChangeRings(player, 50)
+		print("\x88"+"+50 Rings!")
+        S_StartSound(player.mo, sfx_itemup)
+
+	elseif t == MT_PITY_BOX
+		or t == MT_ATTRACT_BOX
+		or t == MT_FORCE_BOX
+		or t == MT_ARMAGEDDON_BOX
+		or t == MT_WHIRLWIND_BOX
+		or t == MT_ELEMENTAL_BOX
+        or t == MT_FLAMEAURA_BOX
+        or t == MT_BUBBLEWRAP_BOX
+        or t == MT_THUNDERCOIN_BOX
+        or t == MT_PITY_GOLDBOX
+		or t == MT_ATTRACT_GOLDBOX
+		or t == MT_FORCE_GOLDBOX
+		or t == MT_ARMAGEDDON_GOLDBOX
+		or t == MT_WHIRLWIND_GOLDBOX
+		or t == MT_ELEMENTAL_GOLDBOX
+        or t == MT_FLAMEAURA_GOLDBOX
+        or t == MT_BUBBLEWRAP_GOLDBOX
+        or t == MT_THUNDERCOIN_GOLDBOX then
+		ChangeRings(player, 5)
+		print("\x88"+"+5 Rings!")
+        S_StartSound(player.mo, sfx_itemup)
+
+	elseif t == MT_SCORE1K_BOX then
+		ChangeRings(player, 10)
+		print("\x88"+"+10 Rings!")
+        S_StartSound(player.mo, sfx_itemup)
+
+	elseif t == MT_SCORE10K_BOX then
+		ChangeRings(player, 17)
+		print("\x88"+"+17 Rings!")
+        S_StartSound(player.mo, sfx_itemup)
+
+	elseif t == MT_INVULN_BOX
+		or t == MT_SNEAKERS_BOX
+        or t == MT_INVULN_GOLDBOX
+		or t == MT_SNEAKERS_GOLDBOX then
+		ChangeRings(player, 20)
+		print("\x88"+"+20 Rings!")
+        S_StartSound(player.mo, sfx_itemup)
+	end
+end)
