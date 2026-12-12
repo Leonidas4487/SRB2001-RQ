@@ -53,9 +53,6 @@ Download the Source and (inside the src folder) zip up the all the files into a 
 Wait for a build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/releases)" section and download it!
 Right now the build in the "[Releases](https://github.com/Leonidas4487/SRB2001-RQ/releases)" section is outdated from the source but you can always do the other options.
 
-### Option D
-If I remember correctly, you need a GitHub account for this one, since this option uses the "[Actions](https://github.com/Leonidas4487/SRB2001-RQ/actions)" tab, which creates a new build every time a commit to main is pushed and uploads it as an artifact of the Workflow (i think)
-
 Btw if you find some error or maybe you have a suggestion, leave it [here](https://github.com/Leonidas4487/SRB2001-RQ/issues) so I can see it! (or i think that's how it works idk)
 
 If you readed this to the end, thanks for seeing this page! 💙
